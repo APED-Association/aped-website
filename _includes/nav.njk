@@ -1,26 +1,31 @@
-{%- macro go(id) -%}{% if standalone %}href="/#{{ id }}"{% else %}href="#" onclick="showPage('{{ id }}')"{% endif %}{%- endmacro -%}
-<nav>
-  <a class="nav-logo" {% if standalone %}href="/"{% else %}href="#" onclick="showPage('home')"{% endif %}>
-    <img class="nav-logo-img" width="48" height="48" loading="eager" decoding="async" src="{{ root }}assets/brand/logo-aped.png" alt="APED Association">
-    <div>
-      <div class="nav-logo-text">{{ site.logo_name }}</div>
-      <div class="nav-logo-sub">{{ site.logo_sub }}</div>
+{% set arrow %}<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>{% endset %}
+<header class="top" data-top>
+  {% if site.banner.on %}<div class="banner">{{ site.banner.text }}{% if site.banner.link %} <a href="{{ site.banner.link | u }}">{{ site.banner.link_label }}</a>{% endif %}</div>{% endif %}
+  <div class="top__in">
+    <a class="brand" href="{{ '' | u }}">
+      <img src="{{ site.logo | u }}" width="42" height="40" alt="">
+      <span><b>APED</b><small>{{ site.tagline }}</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <ul>
+        {% for item in site.menu %}
+        <li{% if loop.index > 4 %} class="opt"{% endif %}><a href="{{ item.url | u }}"{% if page.url == ('/' + item.url) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <div class="top__end">
+      <a class="btn btn--sm top__give" href="{{ site.donate_url }}" target="_blank" rel="noopener">{{ site.give_label }} {{ arrow | safe }}</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav-drawer" data-burger>
+        <span class="sr">Menu</span>
+        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9h20M3 17h20" stroke="currentColor" stroke-width="2.2" fill="none"/></svg>
+      </button>
     </div>
-  </a>
-  <button class="nav-burger" onclick="toggleNav()" aria-label="Open navigation menu">
-    <span></span><span></span><span></span>
-  </button>
-  <div class="nav-links" id="nav-links">
-    <a {{ go('home') }} id="nav-home"{% if not standalone %} class="active"{% endif %}>{{ site.menu.home }}</a>
-    <a {{ go('about') }} id="nav-about">{{ site.menu.about }}</a>
-    <a {{ go('impact') }} id="nav-impact">{{ site.menu.impact }}</a>
-    <a {{ go('project') }} id="nav-project">{{ site.menu.project }}</a>
-    <a {{ go('involve') }} id="nav-involve">{{ site.menu.involve }}</a>
-    <a {{ go('contact') }} id="nav-contact">{{ site.menu.contact }}</a>
-    <a {{ go('news') }} id="nav-news">{{ site.menu.news }}</a>
-{%- for p in collections.extraPages %}{% if p.data.show_in_menu and p.url %}
-    <a href="{{ p.url }}"{% if page.url == p.url %} class="active"{% endif %}>{{ p.data.menu_label or p.data.title }}</a>
-{%- endif %}{% endfor %}
-    <a {{ go('donate') }} class="nav-cta">{{ site.menu.donate }}</a>
   </div>
-</nav>
+  <nav class="drawer" id="nav-drawer" aria-label="Menu" hidden>
+    <ul>
+      <li><a href="{{ '' | u }}">Home</a></li>
+      {% for item in site.menu %}<li><a href="{{ item.url | u }}">{{ item.label }}</a></li>{% endfor %}
+      <li><a href="{{ 'donate/' | u }}">Gift levels</a></li>
+    </ul>
+  </nav>
+</header>

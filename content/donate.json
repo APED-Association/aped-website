@@ -1,44 +1,56 @@
 {
+  "seo_title": "Give: Become a Founding Partner",
+  "seo_description": "Six ways to lay the foundation of the Kpotamé Community Health Center for Women & Children, from $25 to a $5,000 founding gift. Secure through Donorbox.",
   "hero": {
-    "label": "Make a Difference",
-    "title": "Become a Founding Partner",
-    "text": "Every contribution — of any size — builds the foundation of the Kpotamé Rural Health Center and the future it represents."
+    "label": "Give",
+    "title": "Become a founding partner.",
+    "text": "Every gift, of any size, builds the Kpotamé Community Health Center and the future it will hold for 18,000 people in 17 villages. The foundation comes first. Gifts at the $500 and $1,000 levels help raise the walls and the roof.",
+    "image": "assets/img/renders/finished-forecourt",
+    "image_alt": "3D perspective of the finished health center from the front: white walls, a red tiled roof, a round window in the gable, the Centre de Santé sign between two red crosses and a paved forecourt.",
+    "caption": "3D perspective by Komi Joli Tigoe, building technician. Used with his written authorization. Colors adapted for a light page. Not yet built."
   },
-  "gift": {
-    "label": "Choose Your Gift",
-    "title": "Every dollar builds hope"
-  },
-  "amounts": [
-    { "amount": "$25", "note": "Helps lay the foundation", "preselected": false },
-    { "amount": "$100", "note": "Prenatal Care Partner", "preselected": true },
-    { "amount": "$250", "note": "Community health kit", "preselected": false },
-    { "amount": "$500", "note": "Exam Room Founder", "preselected": false },
-    { "amount": "$1,000", "note": "Family health access", "preselected": false },
-    { "amount": "$5,000", "note": "Family Health Champion", "preselected": false }
+  "tiers": [
+    {
+      "amount": "$25",
+      "text": "Helps lay the foundation"
+    },
+    {
+      "amount": "$50",
+      "text": "A step toward a health center for mothers and children"
+    },
+    {
+      "amount": "$100",
+      "text": "Helps build a center that will serve 18,000 people in 17 villages"
+    },
+    {
+      "amount": "$500",
+      "text": "Walls"
+    },
+    {
+      "amount": "$1,000",
+      "text": "Roof"
+    },
+    {
+      "amount": "$5,000",
+      "text": "Founding gift"
+    }
   ],
-  "custom_label": "Or enter a custom amount",
-  "paypal_button": "Donate with PayPal",
-  "secure_note": "Secure payment via Donorbox or PayPal. You confirm the amount on the next screen. Gifts to APED are not tax-deductible in the United States at this time.",
-  "wire": {
-    "heading": "Prefer to send a wire transfer?",
-    "before_email": "Email us at",
-    "after_email": "and we'll send banking details directly."
-  },
+  "tiers_label": "Gift levels on Donorbox",
+  "cta": "Lay the foundation",
+  "secure_note": "Secure payment through Donorbox. You choose your amount, or any other amount, on the next screen. Gifts to APED are not tax-deductible in the United States at this time.",
+  "wire": "Prefer to send a wire transfer, or to give as a company or foundation? Write to [info@apedassociation.org](mailto:info@apedassociation.org) and we will send the banking details directly.",
   "partnership": {
-    "heading": "Your partnership matters beyond the gift.",
-    "text": "As a donor, you'll receive quarterly photo and video updates showing real progress and real human stories from Kpotamé. You become part of the founding story of this community's health center."
+    "title": "Your partnership goes beyond the gift.",
+    "text": "As a founding partner you receive quarterly photo and video updates from Kpotamé: real progress and real stories from the people the center is for. You become part of the founding story of this community's health center."
   },
-  "sidebar": {
-    "title": "Your Founding Partner Gift",
-    "subtitle": "Kpotamé Rural Health Center, Togo",
-    "goal_label": "Foundation Phase Goal",
-    "trust": [
-      "APED founded October 18, 1998",
-      "Quarterly field updates with photos & video",
-      "Officially registered in Togo on August 10, 2000, No. 1073/MISD-SG-DAPSC-DSC",
-      "Community contributed land & labor",
-      "Serving 18,000+ people across 17 villages"
-    ],
-    "question": "Questions? Email"
-  }
+  "trust_title": "Why you can give with confidence.",
+  "trust": [
+    "APED was founded on 18 October 1998 and has worked in the Avé Prefecture ever since",
+    "The community of Kpotamé gave two hectares of land, confirmed by a signed certificate of donation to APED",
+    "Quarterly field updates with photos and video",
+    "Officially registered in Togo on 10 August 2000, No. 1073/MISD-SG-DAPSC-DSC",
+    "Serving 18,000+ people across 17 villages"
+  ],
+  "goal_label": "Milestone one: the foundation",
+  "total_label": "Health center goal"
 }

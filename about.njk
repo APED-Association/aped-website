@@ -1,0 +1,62 @@
+---
+layout: base.njk
+permalink: /about/
+eleventyComputed:
+  title: "{{ about.seo_title }}"
+  description: "{{ about.seo_description }}"
+---
+{% from "macros.njk" import img, pic, arrow, pagehead, ctaband %}
+{% set a = about %}
+{{ pagehead(a.hero.label, a.hero.title, a.hero.text, a.hero.photo, a.hero.photo_alt, a.hero.caption) }}
+
+<section class="sec" aria-labelledby="story-title">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a" data-reveal="head">
+      <p class="kicker">{{ a.story.label }}</p>
+      <h2 class="h2" id="story-title">{{ a.story.title }}</h2>
+      <div class="body prose" style="margin-top:24px">{% for para in a.story.paragraphs %}<p>{{ para | tokens }}</p>{% endfor %}</div>
+    </div>
+    <div class="split__b" data-reveal="rise">
+      <p class="kicker" style="color:var(--muted)">{{ a.story.archive_label }}</p>
+      <div class="archive" style="margin-top:16px">
+        {% for ph in a.story.archive %}<figure><img src="{{ ph.image | u }}" width="{{ ph.w }}" height="{{ ph.h }}" alt="{{ ph.alt }}" loading="lazy" decoding="async"><figcaption>{{ ph.caption }}</figcaption></figure>{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper" aria-labelledby="mission-title">
+  <div class="wrap grid">
+    <div style="grid-column:1/span 4" data-reveal="fade"><p class="kicker">{{ a.mission.label }}</p><h2 class="h2" id="mission-title" style="margin-top:16px">{{ a.mission.title }}</h2></div>
+    <p class="quote" style="grid-column:6/span 7;font-style:normal;font-size:clamp(21px,1.9vw,27px)">{{ a.mission.text }}</p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="values-title">
+  <div class="wrap">
+    <p class="kicker" id="values-title">{{ a.values_label }}</p>
+    <ul class="vals" style="margin-top:32px" data-reveal="steps">{% for v in a.values %}<li><h3>{{ v.title }}</h3><p>{{ v.text }}</p></li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="sec sec--stage" aria-labelledby="terr-title">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a">
+      <p class="kicker">{{ a.territory.label }}</p>
+      <h2 class="h2" id="terr-title">{{ a.territory.title }}</h2>
+    </div>
+    <div class="split__b" data-reveal="right">
+      <div class="body prose">{% for para in a.territory.paragraphs %}<p>{{ para }}</p>{% endfor %}</div>
+      <div class="places">{% for g in a.territory.groups %}<div><b>{{ g.label }}</b><p>{{ g.places | join(", ") }}</p></div>{% endfor %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="team" aria-labelledby="team-title">
+  <div class="wrap grid">
+    <div class="team__head" data-reveal="head"><p class="kicker">{{ a.team.label }}</p><h2 class="h2" id="team-title">{{ a.team.title }}</h2><p class="lead" style="margin-top:18px">{{ a.team.text }}</p></div>
+    <ul class="people">{% for m in team.members %}<li><img src="{{ m.photo | u }}" width="480" height="480" alt="Portrait of {{ m.name }}" loading="lazy" decoding="async"><b>{{ m.name }}</b><span>{{ m.role }}</span></li>{% endfor %}</ul>
+  </div>
+</section>
+
+{{ ctaband("Lay the foundation with us.", "The people of Kpotamé gave the land. **" + site.campaign.milestone_amount + "** lays the foundation of their health center.", "Become a founding partner", site.donate_url) }}

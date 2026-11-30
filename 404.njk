@@ -1,0 +1,16 @@
+---
+layout: base.njk
+permalink: /404.html
+title: Page not found
+noindex: true
+eleventyExcludeFromCollections: true
+---
+{% from "macros.njk" import arrow %}
+<section class="ph ph--plain" aria-labelledby="ph-title" style="min-height:78vh">
+  <div class="ph__copy">
+    <p class="kicker">404</p>
+    <h1 class="display" id="ph-title">This page is not built yet.</h1>
+    <p class="lead">The page you were looking for has moved or never existed. The health center, though, is on its way.</p>
+    <p style="margin-top:36px;display:flex;gap:16px;flex-wrap:wrap"><a class="btn" href="{{ '' | u }}">Return home {{ arrow() }}</a><a class="btn btn--ghost" href="{{ 'our-project/' | u }}">See the health center</a></p>
+  </div>
+</section>

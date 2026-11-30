@@ -1,0 +1,45 @@
+---
+layout: base.njk
+permalink: /get-involved/
+eleventyComputed:
+  title: "{{ involve.seo_title }}"
+  description: "{{ involve.seo_description }}"
+---
+{% from "macros.njk" import img, pic, arrow, pagehead %}
+{% set h = involve.hero %}
+{{ pagehead(h.label, h.title, h.text, h.photo, h.photo_alt, h.caption) }}
+
+<section class="sec" aria-label="Ways to help">
+  <div class="wrap">
+    <ul class="cards3" data-reveal="steps">
+      {% for w in involve.ways %}
+      <li><h2 class="h3">{{ w.title }}</h2><p class="body" style="color:var(--muted)">{{ w.text }}</p>
+        <a class="{% if loop.first %}btn{% else %}tlink{% endif %}" href="{{ w.url | u }}"{% if w.url.indexOf('http') == 0 %} target="_blank" rel="noopener"{% endif %}>{{ w.button }} {{ arrow() }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% set vf = involve.volunteer_form %}
+<section class="sec sec--paper" id="volunteer-form" aria-labelledby="vf-title">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a" data-reveal="head">
+      <p class="kicker">{{ vf.label }}</p>
+      <h2 class="h2" id="vf-title">{{ vf.title }}</h2>
+      <p class="lead">{{ vf.text }}</p>
+    </div>
+    <form class="form split__b" data-ls-form="cCBw6l4XndEZTcWbYWUN" novalidate>
+      <input type="text" name="_hp" tabindex="-1" autocomplete="off" aria-hidden="true" data-ls-field="_hp" class="hp">
+      <div class="form__grid">
+        <div><label for="v-first">First name</label><input id="v-first" type="text" name="First Name" data-ls-name-part="first" autocomplete="given-name" required></div>
+        <div><label for="v-last">Last name</label><input id="v-last" type="text" name="Last Name" data-ls-name-part="last" autocomplete="family-name" required></div>
+        <div><label for="v-email">Email</label><input id="v-email" type="email" name="Email" data-ls-field="email" autocomplete="email" required></div>
+        <div><label for="v-loc">Country or city</label><input id="v-loc" type="text" name="Country / Location" data-ls-field="location"></div>
+        <div><label for="v-int">Area of interest</label><select id="v-int" name="Area of Interest" data-ls-field="interest">{% for o in vf.interests %}<option>{{ o }}</option>{% endfor %}</select></div>
+        <div><label for="v-av">Availability</label><select id="v-av" name="Availability" data-ls-field="availability">{% for o in vf.availability %}<option>{{ o }}</option>{% endfor %}</select></div>
+        <div class="form__full"><label for="v-mot">Why you want to help (a few lines)</label><textarea id="v-mot" name="Motivation Letter" data-ls-field="motivation"></textarea></div>
+      </div>
+      <div><button class="btn" type="submit">{{ vf.button }}</button></div>
+    </form>
+  </div>
+</section>

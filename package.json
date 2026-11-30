@@ -1,11 +1,12 @@
 {
   "name": "aped-website",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "APED Association website. Built with Eleventy, edited with Pages CMS, published by GitHub Pages.",
+  "description": "APED Association website, concept B \"Daylight\". Eleventy, edited with Pages CMS.",
   "scripts": {
     "build": "eleventy",
-    "dev": "eleventy --serve --quiet"
+    "serve": "eleventy && node tools/serve.mjs 8092",
+    "assets": "python3 tools/prep_b.py"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0"

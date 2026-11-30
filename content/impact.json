@@ -1,88 +1,172 @@
 {
+  "seo_title": "Impact 2023 to 2025",
+  "seo_description": "Between 2023 and 2025 APED supported 450+ children through education, built 120 sanitation facilities and reached 600+ households, with a 74% average implementation rate.",
   "hero": {
-    "badge": "Cumulative Impact Report",
+    "label": "Impact report 2023 to 2025",
     "title": "Three years of measurable change in rural Togo.",
-    "text": "Between 2023 and 2025, APED implemented integrated community development programs across education, maternal health, WASH, vocational training, and women's economic empowerment — achieving a 74% overall implementation rate despite financial and logistical constraints.",
-    "photo": "/assets/photos/children-school.webp"
+    "text": "Between 2023 and 2025, APED ran integrated community programs across education, maternal health, WASH, vocational training and women's economic empowerment, reaching a 74% overall implementation rate despite financial and logistical constraints.",
+    "photo": "assets/img/photos/sewing-workshop",
+    "photo_alt": "A young woman sews at a machine in a workshop, with fabric piled around her.",
+    "caption": "A sewing workshop. Photograph: APED."
   },
   "figures": [
-    { "number": "450", "label": "Vulnerable children supported through education, 256 of them girls" },
-    { "number": "120", "label": "Sanitation facilities constructed" },
-    { "number": "170+", "label": "Women in health & economic empowerment" },
-    { "number": "600+", "label": "Households reached through WASH interventions" },
-    { "number": "74%", "label": "Average program implementation rate" }
+    {
+      "number": "450+",
+      "label": "Vulnerable children supported through education, 256 of them girls"
+    },
+    {
+      "number": "120",
+      "label": "Sanitation facilities built"
+    },
+    {
+      "number": "170+",
+      "label": "Women in health and economic empowerment programs"
+    },
+    {
+      "number": "600+",
+      "label": "Households reached through WASH"
+    },
+    {
+      "number": "74%",
+      "label": "Average program implementation rate"
+    }
   ],
   "performance": {
-    "label": "Program Performance Summary",
-    "title": "Sector-by-sector delivery, 2023 – 2025",
-    "text": "Six program areas, planned vs. achieved. Strong field execution in maternal health and WASH infrastructure; gaps in vocational training and hygiene-kit distribution flag where additional funding will compound impact.",
+    "label": "Program performance",
+    "title": "Planned against achieved, 2023 to 2025.",
+    "text": "Six program areas. Strong field delivery in maternal health and WASH infrastructure; the gaps in vocational training and hygiene kits show where more funding goes furthest.",
     "sectors": [
-      { "name": "Education", "planned": "600", "achieved": "450", "rate": 75 },
-      { "name": "Maternal Health", "planned": "60", "achieved": "60", "rate": 100 },
-      { "name": "WASH Infrastructure", "planned": "120", "achieved": "120", "rate": 100 },
-      { "name": "Hygiene Kits Distribution", "planned": "150", "achieved": "105", "rate": 70 },
-      { "name": "Vocational Training", "planned": "90", "achieved": "55", "rate": 61 },
-      { "name": "Women's Economic Empowerment", "planned": "120", "achieved": "110", "rate": 92 }
+      {
+        "name": "Education",
+        "planned": "600",
+        "achieved": "450",
+        "rate": 75
+      },
+      {
+        "name": "Maternal Health",
+        "planned": "60",
+        "achieved": "60",
+        "rate": 100
+      },
+      {
+        "name": "WASH Infrastructure",
+        "planned": "120",
+        "achieved": "120",
+        "rate": 100
+      },
+      {
+        "name": "Hygiene Kits Distribution",
+        "planned": "150",
+        "achieved": "105",
+        "rate": 70
+      },
+      {
+        "name": "Vocational Training",
+        "planned": "90",
+        "achieved": "55",
+        "rate": 61
+      },
+      {
+        "name": "Women's Economic Empowerment",
+        "planned": "120",
+        "achieved": "110",
+        "rate": 92
+      }
     ]
   },
   "insights": [
-    { "title": "Where APED is exceptional", "text": "Maternal Health (100%) and WASH Infrastructure (100%) demonstrate strong field execution capacity. Women's Economic Empowerment (92%) shows high community engagement and program-fit. These are areas where capital scales directly into outcomes.", "warning": false },
-    { "title": "Where targeted investment compounds", "text": "Vocational Training (61%) and Hygiene Kits Distribution (70%) underperformed primarily due to resource limitations. Each has a clear unit-cost path to scale — additional funding here removes the bottleneck rather than testing a new theory of change.", "warning": true }
+    {
+      "title": "Where APED is exceptional",
+      "text": "Maternal Health (100%) and WASH Infrastructure (100%) show strong field execution. Women's Economic Empowerment (92%) shows high community engagement. These are areas where funding turns directly into outcomes."
+    },
+    {
+      "title": "Where targeted funding goes furthest",
+      "text": "Vocational Training (61%) and Hygiene Kits Distribution (70%) fell short mainly for lack of resources. Each has a clear cost per person to scale: more funding removes the bottleneck rather than testing a new idea."
+    }
   ],
   "community": {
-    "label": "Community Impact",
-    "title": "Beyond the numbers — what changed in daily life",
+    "label": "Community impact",
+    "title": "What changed in daily life.",
+    "photo": "assets/img/photos/hair-salon",
+    "photo_alt": "A busy hair salon: women and apprentices at work in front of a long mirror.",
+    "caption": "A salon at work. Photograph: APED.",
     "areas": [
-      { "icon": "📚", "color": "edu", "title": "Education", "points": ["Improved school attendance among vulnerable children", "Reduced dropout tendencies in targeted communities", "Increased parental involvement in education"] },
-      { "icon": "🏥", "color": "health", "title": "Maternal & Community Health", "points": ["Increased access to prenatal consultations", "Improved postnatal follow-up services", "Strengthened community awareness on maternal health practices"] },
-      { "icon": "💧", "color": "wash", "title": "Water, Sanitation & Hygiene", "points": ["Improved hygiene practices at the household level", "Reduction in waterborne disease risks", "Strengthened environmental sanitation systems"] },
-      { "icon": "👩🏾‍🤝‍👩🏾", "color": "women", "title": "Women's Economic Empowerment", "points": ["Increased income-generating opportunities for women", "Development of small-scale productive activities", "Strengthened leadership and participation in community decision-making"] }
+      {
+        "title": "Education",
+        "points": [
+          "Better school attendance among vulnerable children",
+          "Fewer dropouts in the communities we work in",
+          "More parents involved in their children's schooling"
+        ]
+      },
+      {
+        "title": "Maternal & Community Health",
+        "points": [
+          "More access to prenatal consultations",
+          "Better postnatal follow-up",
+          "Stronger community awareness of maternal health practices"
+        ]
+      },
+      {
+        "title": "Water, Sanitation & Hygiene",
+        "points": [
+          "Better hygiene at home",
+          "Lower risk of waterborne disease",
+          "Stronger environmental sanitation"
+        ]
+      },
+      {
+        "title": "Women's Economic Empowerment",
+        "points": [
+          "More income-generating opportunities for women",
+          "New small productive activities",
+          "More women leading and taking part in community decisions"
+        ]
+      }
     ]
+  },
+  "testimony": {
+    "label": "In her words",
+    "title": "Why the health center comes next.",
+    "text": "Maternal health programs reached every target. What they cannot do is shorten the road. Mawunyo explains what the distance means for mothers like her: the hard journey of a pregnant woman to the nearest health center, and the emergency transfer to a hospital when more specialized care is needed.",
+    "video": "assets/video/testimony-mawunyo-en.mp4",
+    "poster": "assets/img/photos/testimony-poster-360.webp",
+    "video_label": "Watch Mawunyo, 56 s",
+    "video_alt": "Mawunyo, holding her baby, speaks to the camera in a garden, with English subtitles."
   },
   "challenges": {
-    "label": "Key Challenges",
-    "title": "What's standing between APED and 10× impact",
+    "label": "Key challenges",
+    "title": "What stands between APED and more impact.",
     "items": [
-      "Limited funding for scaling child health and vaccination programs.",
-      "Insufficient resources for expanding vocational training initiatives.",
-      "Need for broader WASH awareness and behavior-change campaigns.",
-      "Limited access to primary healthcare infrastructure in rural communities."
+      "Limited funding to scale child health and vaccination programs",
+      "Not enough resources to expand vocational training",
+      "A need for broader WASH awareness and behavior-change campaigns",
+      "Limited primary health care infrastructure in rural communities"
     ]
   },
-  "priority": {
-    "label": "Strategic Priority 2026 – 2028",
-    "title": "Community Health Center — Kpotamé",
-    "paragraphs": [
-      "Access to healthcare remains a major challenge in Kpotamé and surrounding rural communities. Many households travel long distances to access basic medical consultations, prenatal and postnatal care, child vaccinations, and emergency healthcare.",
-      "To address this critical gap, APED has identified the construction of a Community Health Center in Kpotamé as the strategic priority for 2026–2028."
-    ],
-    "services": ["Basic medical consultations", "Prenatal and postnatal care", "Child vaccination services", "Emergency healthcare"],
-    "button": "See the Full Project Plan →",
-    "photo": "/assets/photos/construction-site.webp"
-  },
   "outlook": {
-    "label": "Strategic Outlook 2026 – 2028",
-    "title": "How APED scales next",
+    "label": "Strategic outlook 2026 to 2028",
+    "title": "How APED grows next.",
     "items": [
-      "Construction & operationalization of the Kpotamé Community Health Center",
-      "Expansion of WASH programs to additional rural villages",
-      "Relaunch & strengthening of child vaccination initiatives",
-      "Scaling of vocational training & women's empowerment programs",
-      "Strengthening monitoring & evaluation systems for better impact tracking"
+      "Build and open the Kpotamé Community Health Center",
+      "Expand WASH programs to more rural villages",
+      "Relaunch and strengthen child vaccination",
+      "Scale vocational training and women's empowerment",
+      "Strengthen monitoring and evaluation for better impact tracking"
     ]
   },
   "why": {
-    "label": "Why Support APED",
-    "title": "A high-impact investment in scalable, sustainable rural transformation",
+    "label": "Why support APED",
+    "title": "A grounded investment in rural Togo.",
     "reasons": [
-      "Proven ability to deliver measurable impact across education, health, WASH, and economic empowerment",
-      "Strong community presence and trust at the grassroots level",
-      "High implementation efficiency despite limited resources (74% overall rate)",
-      "Scalable and sustainable intervention models",
-      "Clear strategic vision with high-impact priorities such as the Kpotamé Health Center",
-      "Open to development agencies, foundations, and impact investors committed to rural Togo"
+      "Measurable delivery across education, health, WASH and economic empowerment",
+      "Deep community presence and trust at the grassroots",
+      "High implementation efficiency on limited resources (74% overall)",
+      "Intervention models that can scale and last",
+      "A clear priority: the Kpotamé Community Health Center",
+      "Open to development agencies, foundations and impact investors committed to rural Togo"
     ],
-    "primary_button": "Become a Founding Partner",
-    "secondary_button": "Discuss a Partnership"
+    "primary_button": "Lay the foundation",
+    "secondary_button": "Discuss a partnership"
   }
 }

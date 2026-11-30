@@ -1,0 +1,60 @@
+{# Responsive webp from <base>-<w>.webp. widths: list, largest last. #}
+{# pic: widths and true pixel size come from assets/img/manifest.json (tools/manifest.py) #}
+{% macro pic(base, alt, sizes="100vw", cls="", eager=false) %}
+{%- set m = base | meta -%}
+{{ img(base, m.widths, alt, m.w, m.h, sizes, cls, eager) }}
+{%- endmacro %}
+
+{% macro img(base, widths, alt, w, h, sizes="100vw", cls="", eager=false) %}
+<img{% if cls %} class="{{ cls }}"{% endif %} src="{{ (base + '-' + widths[widths.length - 1] + '.webp') | u }}" srcset="{{ base | srcset(widths) }}" sizes="{{ sizes }}" width="{{ w }}" height="{{ h }}" alt="{{ alt }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}>
+{%- endmacro %}
+
+{% macro arrow() %}<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>{% endmacro %}
+
+{# The floor plan sheet with English labels where his French room names were. #}
+{% macro floorplan(h, site, wide=false) %}
+<figure class="sheet">
+  <div class="plan">
+    {{ pic(h.plan, h.plan_alt, "(max-width:900px) 92vw, 50vw") }}
+    {% for r in h.rooms %}<span class="chip{% if r.key %} chip--key{% endif %}" style="left:{{ r.x }}%;top:{{ r.y }}%">{{ r.name }}</span>{% endfor %}
+  </div>
+  <figcaption class="sheet__title"><b>{{ h.sheet_title }}</b><span>English labels added</span></figcaption>
+</figure>
+<p class="credit">{{ site.credit }} {{ h.credit_note }}</p>
+{% endmacro %}
+
+{# The testimony: poster first, the video only loads when pressed. #}
+{% macro testimony(t) %}
+<div class="vid" data-video>
+  <img src="{{ t.poster | u }}" width="360" height="640" alt="{{ t.video_alt }}" loading="lazy" decoding="async">
+  <button type="button" data-src="{{ t.video | u }}" aria-label="Play: {{ t.video_label }}"><span><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1.5v21L20.5 12z" fill="#B2492A"/></svg></span></button>
+</div>
+{% endmacro %}
+
+{# Inner page head: copy on the ground, one image running to the right edge. #}
+{% macro pagehead(label, title, text, image, alt, caption, sky=false, cta=false, ctaUrl="", fx="50%") %}
+<section class="ph{% if sky %} ph--sky{% endif %}" aria-labelledby="ph-title">
+  <div class="ph__copy">
+    <p class="kicker">{{ label }}</p>
+    <h1 class="display" id="ph-title">{{ title }}</h1>
+    <p class="lead">{{ text | inline | safe }}</p>
+    {% if cta %}<a class="btn" href="{{ ctaUrl }}" target="_blank" rel="noopener">{{ cta }} {{ arrow() }}</a>{% endif %}
+  </div>
+  <figure class="ph__media" style="--fx:{{ fx }}">
+    {{ pic(image, alt, "(max-width:900px) 150vw, 100vw", "", true) }}
+    {% if caption %}<figcaption class="cap">{{ caption }}</figcaption>{% endif %}
+  </figure>
+</section>
+{% endmacro %}
+
+{% macro ctaband(title, text, button, url, secondary="", secondaryUrl="") %}
+<section class="cta-band" aria-label="{{ title }}">
+  <div class="wrap inner">
+    <div class="a"><h2 class="h2">{{ title }}</h2>{% if text %}<p class="lead">{{ text | inline | safe }}</p>{% endif %}</div>
+    <div class="b" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end">
+      <a class="btn" href="{{ url }}"{% if url.indexOf('http') == 0 %} target="_blank" rel="noopener"{% endif %}>{{ button }} {{ arrow() }}</a>
+      {% if secondary %}<a class="btn btn--ghost" style="color:#fff;box-shadow:inset 0 0 0 1.5px #fff" href="{{ secondaryUrl }}">{{ secondary }}</a>{% endif %}
+    </div>
+  </div>
+</section>
+{% endmacro %}

@@ -1,0 +1,19 @@
+{
+  "seo_title": "News From the Field",
+  "seo_description": "Stories, milestones and updates from APED's work in the Avé Prefecture of Togo.",
+  "label": "News",
+  "title": "Latest from APED",
+  "posts": [
+    {
+      "title": "Welcome to the New APED Website",
+      "date": "2026-07-25",
+      "thumbnail": "",
+      "body": "We are proud to launch APED's new home online. Here you can follow our work across the Avé Prefecture of Togo (education, rural health care, water and sanitation, and women's empowerment) and see the progress of the **Kpotamé Community Health Center for Women & Children**."
+    }
+  ],
+  "article_cta": {
+    "title": "Give a girl the chance to finish. She will do the rest.",
+    "text": "Whether it is $25 or $5,000, every contribution is tracked, reported, and felt by real families in Kpotamé.",
+    "button": "Lay the foundation"
+  }
+}

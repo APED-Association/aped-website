@@ -1,0 +1,81 @@
+---
+layout: base.njk
+permalink: /our-project/
+eleventyComputed:
+  title: "{{ project.seo_title }}"
+  description: "{{ project.seo_description }}"
+---
+{% from "macros.njk" import img, pic, arrow, floorplan, pagehead, ctaband %}
+{% set p = project %}
+{{ pagehead(p.hero.label, p.hero.title, p.hero.text, p.hero.image, p.hero.image_alt, p.hero.caption, false, p.hero.cta, site.donate_url, "64%") }}
+
+<section class="sec" style="padding-top:96px" aria-label="The center in numbers">
+  <div class="wrap"><ul class="facts">{% for f in p.facts %}<li><b>{{ f.number }}</b><span>{{ f.label }}</span></li>{% endfor %}</ul></div>
+</section>
+
+<section class="sec sec--paper" aria-labelledby="field-title">
+  <div class="wrap split">
+    <div class="split__a" data-reveal="head">
+      <p class="kicker">{{ p.field.label }}</p>
+      <h2 class="h2" id="field-title">{{ p.field.title }}</h2>
+      <div class="body prose" style="margin-top:22px">{% for para in p.field.paragraphs %}<p>{{ para | tokens }}</p>{% endfor %}</div>
+    </div>
+    <figure class="photo split__b">
+      {{ pic(p.field.photo, p.field.photo_alt, "(max-width:900px) 100vw, 48vw") }}
+      <figcaption>{{ p.field.caption }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+{% set d = p.drawings %}
+<section class="sec sec--stage" id="plans" aria-labelledby="plans-title">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div class="split__a" style="grid-column:1/span 6" data-reveal="head"><p class="kicker">{{ d.label }}</p><h2 class="h2" id="plans-title">{{ d.title }}</h2></div>
+      <div class="split__b" style="grid-column:8/span 5"><p class="lead">{{ d.text }}</p></div>
+    </div>
+    <div class="sheets">
+      {% for s in d.sheets %}
+      <div{% if s.wide %} class="wide"{% endif %}>
+        {% if s.floorplan %}
+          {{ floorplan(home.holds, site) }}
+        {% else %}
+        <figure class="sheet{% if s.ink %} sheet--ink{% endif %}">
+          {{ pic(s.image, s.alt, "(max-width:900px) 92vw, " + ("88vw" if s.wide else "44vw")) }}
+          <figcaption class="sheet__title"><b>{{ s.title }}</b><span>{{ "Re-inked for a light page" if s.reinked else "As drawn" }}</span></figcaption>
+          <p class="d">{{ s.text }}</p>
+        </figure>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <p class="credit" style="max-width:820px">{{ site.credit }} {{ site.credit_light }} The elevations and section B-B are shown in his own colors with the French titles cropped off.</p>
+    <h3 class="h3" style="margin-top:64px">{{ d.room_key_title }}</h3>
+    <ul class="key">{% for k in d.room_key %}<li>{{ k.en }}</li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="renders-title">
+  <div class="wrap" data-reveal="head">
+    <p class="kicker">{{ d.renders_title }}</p>
+    <h2 class="h2" id="renders-title" style="margin-top:16px">How the finished center is meant to look.</h2>
+    <div class="renders" style="grid-template-columns:repeat(3,1fr)">
+      {% for r in d.renders %}<figure>{{ pic(r.image, r.alt, "(max-width:900px) 100vw, 30vw") }}<figcaption>{{ r.title }}</figcaption></figure>{% endfor %}
+    </div>
+    <p class="credit">{{ d.renders_note }}</p>
+  </div>
+</section>
+
+{% set r = p.roadmap %}
+<section class="sec sec--paper" aria-labelledby="road-title">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div class="split__a" style="grid-column:1/span 6" data-reveal="head"><p class="kicker">{{ r.label }}</p><h2 class="h2" id="road-title">{{ r.title }}</h2></div>
+      <div class="split__b" style="grid-column:8/span 5"><p class="lead">{{ r.text }}</p></div>
+    </div>
+    <ol class="road" data-reveal="steps">{% for ph in r.phases %}<li{% if ph.active %} class="is-on"{% endif %}><p class="num">{{ ph.number }}</p><h3>{{ ph.title }}</h3><p class="st">{{ ph.status }}</p><p>{{ ph.text | tokens }}</p></li>{% endfor %}</ol>
+    <p style="margin-top:40px"><a class="tlink" href="{{ '' | u }}#flyover">Watch it rise, phase by phase {{ arrow() }}</a></p>
+  </div>
+</section>
+
+{{ ctaband(p.partners.title, p.partners.text, p.partners.cta, site.donate_url) }}

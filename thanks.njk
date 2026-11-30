@@ -1,0 +1,19 @@
+---
+layout: base.njk
+permalink: /thanks/
+eleventyExcludeFromCollections: true
+noindex: true
+eleventyComputed:
+  title: "{{ thanks.seo_title }}"
+---
+{% from "macros.njk" import arrow %}
+<section class="ph ph--plain" aria-labelledby="ph-title" style="min-height:78vh">
+  <div class="ph__copy">
+    <p class="kicker">{{ thanks.label }}</p>
+    <h1 class="display" id="ph-title">{{ thanks.title }}</h1>
+    <p class="lead">{{ thanks.text }}</p>
+    <p style="margin-top:32px;font-weight:700">{{ thanks.tip_heading }}</p>
+    <p class="small" style="font-size:16px;max-width:620px">{{ thanks.tip_text | inline | safe }}</p>
+    <p style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap"><a class="btn" href="{{ '' | u }}">{{ thanks.home_button }} {{ arrow() }}</a><a class="btn btn--ghost" href="{{ 'impact/' | u }}">{{ thanks.impact_button }}</a></p>
+  </div>
+</section>

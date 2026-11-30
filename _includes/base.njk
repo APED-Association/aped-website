@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set pageTitle = (title | tokens) + " | " + site.seo.title_suffix if title else site.name %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ (description or site.seo.description) | tokens }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta name="theme-color" content="#EDEFEA">
+{% if noindex %}<meta name="robots" content="noindex">{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ (description or site.seo.description) | tokens }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/{{ site.seo.og_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.seo.og_alt }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ 'assets/img/brand/favicon-32.png' | u }}" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ 'assets/img/brand/apple-touch-icon.png' | u }}">
+<link rel="preload" href="{{ 'assets/fonts/merriweather-latin-400-normal.woff2' | u }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ 'assets/fonts/nunito-sans-latin-wght-normal.woff2' | u }}" as="font" type="font/woff2" crossorigin>
+{% if preload %}{% for p in preload %}<link rel="preload" as="image" href="{{ p.href | u }}"{% if p.srcset %} imagesrcset="{{ p.srcset }}" imagesizes="{{ p.sizes }}"{% endif %}{% if p.media %} media="{{ p.media }}"{% endif %} fetchpriority="high">
+{% endfor %}{% endif %}
+<style>{% include "site.css" %}</style>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"APED Association","alternateName":"{{ site.full_name }}","url":"{{ site.url }}","email":"{{ site.email }}","telephone":"{{ site.whatsapp }}","sameAs":["{{ site.linkedin_url }}"],"foundingDate":"{{ site.founded }}","address":{"@type":"PostalAddress","addressLocality":"Assahoun","addressRegion":"Maritime Region","addressCountry":"TG"}}</script>
+</head>
+<body class="{{ bodyClass or '' }}">
+<a class="skip" href="#main">Skip to content</a>
+{% include "nav.njk" %}
+<main id="main">
+{{ content | safe }}
+</main>
+{% include "footer.njk" %}
+<script src="{{ 'assets/js/site.js' | u }}" defer></script>
+</body>
+</html>

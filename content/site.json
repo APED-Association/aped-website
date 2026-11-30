@@ -1,21 +1,72 @@
 {
+  "name": "APED Association",
+  "full_name": "Association pour l'Appui à la Promotion des Enfants Déshérités",
+  "url": "https://apedassociation.org",
   "email": "info@apedassociation.org",
+  "whatsapp": "+228 96 66 59 34",
+  "whatsapp_url": "https://wa.me/22896665934",
   "founded": "1998-10-18",
-  "logo_name": "APED",
-  "logo_sub": "Association — Togo",
-  "menu": {
-    "home": "Home",
-    "about": "About Us",
-    "impact": "Impact",
-    "project": "Our Project",
-    "involve": "Get Involved",
-    "contact": "Contact",
-    "news": "News",
-    "donate": "Donate Now"
+  "location": "Assahoun, Avé Prefecture, Maritime Region, Togo",
+  "linkedin_label": "Association APED on LinkedIn",
+ "linkedin_url": "https://www.linkedin.com/company/aped-association/",
+  "logo": "assets/img/brand/logo-mark-96.webp",
+  "logo_alt": "APED Association logo",
+  "donate_url": "https://donorbox.org/rural-health-center-for-women-and-children-kpotame-assahoun-togo-943932",
+  "give_label": "Give",
+  "menu": [
+    {
+      "label": "The health center",
+      "url": "our-project/"
+    },
+    {
+      "label": "Our story",
+      "url": "about/"
+    },
+    {
+      "label": "Impact",
+      "url": "impact/"
+    },
+    {
+      "label": "Get involved",
+      "url": "get-involved/"
+    },
+    {
+      "label": "News",
+      "url": "news/"
+    },
+    {
+      "label": "Contact",
+      "url": "contact/"
+    }
+  ],
+  "campaign": {
+    "name": "Laying the Foundation",
+    "milestone_label": "Milestone one: the foundation",
+    "milestone_amount": "$41,522",
+    "total_label": "Health center goal",
+    "total_amount": "$450K"
   },
-  "fundraising": {
-    "phase_name": "Foundation Phase",
-    "project_total": "$450,000"
+  "credit": "Plans and 3D perspectives by Komi Joli Tigoe, building technician. Used with his written authorization.",
+  "seo": {
+    "title_suffix": "APED Association",
+    "description": "APED is a Togolese nonprofit at work in the Avé Prefecture since 1998. Help lay the foundation of the Kpotamé Community Health Center, a health center for women and children serving 18,000+ people in 17 villages.",
+    "og_image": "assets/img/brand/og-card-b.jpg",
+    "og_alt": "APED Association: the nearest care is up to 40 km down this road. Lay the foundation of the Kpotamé Community Health Center."
   },
-  "footer_text": "APED Association. All rights reserved."
+  "newsletter": {
+    "title": "Stay close to the work",
+    "text": "Field updates, milestones and stories from the Avé Prefecture. A few times a year, never more.",
+    "placeholder": "your@email.com",
+    "button": "Keep me posted"
+  },
+  "footer_line": "At work in the Avé Prefecture since 1998.",
+  "footer_text": "APED Association. All rights reserved.",
+  "tagline": "Association, Togo",
+  "credit_light": "Colors adapted for a light page; English labels added; his lines and dimensions unchanged.",
+  "banner": {
+    "on": false,
+    "text": "",
+    "link_label": "",
+    "link": ""
+  }
 }

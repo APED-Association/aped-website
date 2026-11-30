@@ -1,44 +1,102 @@
 {
+  "seo_title": "About APED: Our Story and Team",
+  "seo_description": "APED is a Togolese nonprofit founded on 18 October 1998 by young people from the Avé Prefecture. Our story, mission, values, territory and team.",
   "hero": {
-    "label": "Who We Are",
-    "title": "A Togolese nonprofit born from the communities it serves",
-    "text": "Founded on October 18, 1998 by young people from the Avé Prefecture who refused to accept the conditions they saw around them. Independent, non-political, and rooted in respect for local cultures.",
-    "button": "Support Our Mission",
-    "photo": "/assets/photos/community-1.webp"
+    "label": "Our story",
+    "title": "A Togolese nonprofit born from the communities it serves.",
+    "text": "Founded on 18 October 1998 by young people from the Avé Prefecture who refused to accept the conditions they saw around them. Independent, non-political, and rooted in respect for local cultures.",
+    "photo": "assets/img/photos/schoolchildren",
+    "photo_alt": "Five schoolchildren with backpacks stand together in a grassy field.",
+    "caption": "Schoolchildren. Photograph: APED."
+  },
+  "story": {
+    "label": "How it began",
+    "title": "Born from a refusal to stand by.",
+    "paragraphs": [
+      "It began with a feeling that something was not right. Too many children were growing up without protection, without support, without access to school or to care. A group of young people from Avé decided they could no longer do nothing.",
+      "{years} years later, APED is still led by people who live in the communities it serves. The work is specific: a sponsorship that covers the school term a family could not, an apprenticeship that becomes an income, a village assembly where people learn what they are entitled to ask for, and now a health center on land the community gave."
+    ],
+    "archive_label": "From the archive",
+    "archive": [
+      {
+        "image": "assets/img/photos/archive-photo6-600.webp",
+        "w": 600,
+        "h": 391,
+        "alt": "An old printed photograph of a large group of schoolchildren and adults standing together outdoors.",
+        "caption": "From APED's archive."
+      },
+      {
+        "image": "assets/img/photos/archive-photo7-600.webp",
+        "w": 600,
+        "h": 387,
+        "alt": "An old printed photograph of a man in a patterned shirt handing something to a girl at an outdoor community gathering.",
+        "caption": "From APED's archive."
+      }
+    ]
   },
   "mission": {
-    "label": "Our Mission",
-    "title": "Simple, urgent, and unwavering",
-    "text": "To support underprivileged children by giving them access to education and essential healthcare. To walk alongside vulnerable communities — providing prevention, awareness, and access to basic health services. To stand with girls and young women so they can improve their living conditions, find their place in society, and move forward with dignity, strength and hope."
+    "label": "Our mission",
+    "title": "Simple, urgent and unwavering.",
+    "text": "To support underprivileged children by giving them access to education and essential health care. To walk alongside vulnerable communities, providing prevention, awareness and access to basic health services. To stand with girls and young women so they can improve their living conditions, find their place in society, and move forward with dignity, strength and hope."
   },
+  "values_label": "What we hold to",
   "values": [
-    { "title": "Education as a Right", "text": "Every child deserves school access. Our family sponsorship programs ensure children don't just enroll — they stay, graduate, and go further." },
-    { "title": "Health as a Foundation", "text": "Without health, nothing else is possible. We set up social and health infrastructure to relieve suffering and meet the needs of local communities." },
-    { "title": "Partnership, Not Dependency", "text": "Our work is rooted in win-win partnerships where everyone contributes and benefits. The community leads; we walk alongside." },
-    { "title": "Girls First", "text": "Through vocational training, rights promotion, and capacity building — we support girls' integration into working life with dignity." },
-    { "title": "Economic Autonomy", "text": "Income-generating activities — sponsorship, agriculture, vocational training — help families fund their children's schooling sustainably." },
-    { "title": "Active Citizenship", "text": "Civic education and community awareness build communities that advocate for themselves and hold space for one another." }
+    {
+      "title": "Education as a right",
+      "text": "Every child deserves school. Our family sponsorship programs make sure children do not just enroll: they stay, graduate and go further."
+    },
+    {
+      "title": "Health as a foundation",
+      "text": "Without health, nothing else is possible. We set up social and health infrastructure to relieve suffering and meet local needs."
+    },
+    {
+      "title": "Partnership, not dependency",
+      "text": "Our work is rooted in partnerships where everyone contributes and benefits. The community leads; we walk alongside."
+    },
+    {
+      "title": "Girls first",
+      "text": "Through vocational training, rights promotion and capacity building, we support girls into working life with dignity."
+    },
+    {
+      "title": "Economic autonomy",
+      "text": "Income-generating activities, from sponsorship to agriculture to vocational training, help families pay for school themselves."
+    },
+    {
+      "title": "Active citizenship",
+      "text": "Civic education and community awareness build communities that advocate for themselves and hold space for one another."
+    }
   ],
-  "team_section": {
-    "label": "Our Leadership",
-    "title": "The people behind the mission",
-    "text": "A team rooted in the Avé Prefecture — leading APED's programs in education, health, WASH, and women's empowerment."
-  },
   "territory": {
-    "label": "Area of Intervention",
+    "label": "Where we work",
     "title": "Avé Prefecture, Maritime Region of Togo",
     "paragraphs": [
-      "Our association works across approximately 1,146 km², home to nearly 120,000 people. This is where our actions come to life — close to the communities we serve.",
-      "Avé is divided into two municipalities across eight cantons. In each, live families, children, and young people facing multiple vulnerabilities. It is alongside them that we work every day."
+      "Our association works across about 1,146 km², home to nearly 120,000 people. This is where our actions come to life, close to the communities we serve.",
+      "Avé is divided into two municipalities across eight cantons. In each live families, children and young people facing many vulnerabilities. It is alongside them that we work every day."
     ],
-    "municipality_1_label": "Municipality 1",
-    "municipality_1": ["Assahoun", "Kévé", "Tovégan", "Zolo", "Edzi"],
-    "municipality_2_label": "Municipality 2",
-    "municipality_2": ["Aképé", "Badja", "Noépé"]
+    "groups": [
+      {
+        "label": "Municipality 1",
+        "places": [
+          "Assahoun",
+          "Kévé",
+          "Tovégan",
+          "Zolo",
+          "Edzi"
+        ]
+      },
+      {
+        "label": "Municipality 2",
+        "places": [
+          "Aképé",
+          "Badja",
+          "Noépé"
+        ]
+      }
+    ]
   },
-  "newsletter": {
-    "title": "Stay close to the work.",
-    "text": "Field updates, milestones, and stories from the Avé Prefecture.",
-    "button": "Keep me posted"
+  "team": {
+    "label": "Our leadership",
+    "title": "The people behind the mission.",
+    "text": "A team rooted in the Avé Prefecture, leading APED's work in education, health, WASH and women's empowerment."
   }
 }

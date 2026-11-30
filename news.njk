@@ -1,0 +1,26 @@
+---
+layout: base.njk
+permalink: /news/
+bodyClass: is-news
+eleventyComputed:
+  title: "{{ news.seo_title }}"
+  description: "{{ news.seo_description }}"
+---
+{% from "macros.njk" import arrow %}
+<section class="ph ph--plain" aria-labelledby="ph-title">
+  <div class="ph__copy"><p class="kicker">{{ news.label }}</p><h1 class="display" id="ph-title">{{ news.title }}</h1></div>
+</section>
+<section class="sec" style="padding-top:24px" aria-label="Articles">
+  <div class="wrap">
+    <ul class="posts" data-reveal="steps">
+      {% for a in collections.articles %}
+      <li><time datetime="{{ a.date | isoDate }}">{{ a.date | longDate }}</time>
+        <div><h2><a href="{{ a.url | url }}">{{ a.data.title }}</a></h2><p>{{ a.data.summary }}</p><a class="tlink" href="{{ a.url | url }}" aria-label="Read the article: {{ a.data.title }}">Read the article {{ arrow() }}</a></div>
+        {% if a.data.thumbnail %}<img src="{{ a.data.thumbnail | u }}" width="700" height="307" alt="{{ a.data.thumbnail_alt }}" loading="lazy" decoding="async">{% else %}<span></span>{% endif %}</li>
+      {% endfor %}
+      {% for p in news.posts %}
+      <li><time datetime="{{ p.date }}">{{ p.date | longDate }}</time><div><h2>{{ p.title }}</h2><p>{{ p.body | inline | safe }}</p></div><span></span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

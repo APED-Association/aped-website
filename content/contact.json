@@ -1,15 +1,31 @@
 {
+  "seo_title": "Contact APED",
+  "seo_description": "Write to APED Association in the Avé Prefecture, Togo. Donors, partners, journalists and volunteers welcome.",
   "label": "Contact",
   "title": "Let's build something meaningful together.",
-  "text": "Whether you're a prospective donor, a partner organization, a journalist, or someone who simply wants to learn more — we'd love to hear from you.",
-  "location": "Avé Prefecture, Maritime Region, Togo",
+  "text": "Whether you are a donor, a partner organization, a journalist or someone who simply wants to learn more, we would love to hear from you.",
+  "location_label": "Where",
+  "location": "Assahoun, Avé Prefecture, Maritime Region, Togo",
+  "email_label": "Email",
+  "whatsapp_label": "WhatsApp",
+  "linkedin_label": "LinkedIn",
   "linkedin": "Association APED",
-  "linkedin_url": "https://www.linkedin.com/company/aped-association/",
-  "donorbox": "donorbox.org/healthcenter-assah",
+  "donorbox_label": "Donorbox campaign",
+  "donorbox": "Give on Donorbox",
   "recruiting": {
-    "title": "Currently Recruiting",
-    "text": "Communication & Donor Engagement Volunteers — 3–6 month commitment. Send CV + motivation letter to",
-    "subject": "Application – APED Communication Intern"
+    "title": "Currently recruiting",
+    "text": "Communication and donor engagement volunteers, 3 to 6 months. Send your CV and a motivation letter to",
+    "subject": "Application: APED Communication Intern"
   },
-  "form_title": "Send us a message"
+  "form_title": "Send us a message",
+  "roles": [
+    "Potential Donor",
+    "Partner Organization",
+    "Volunteer",
+    "Media"
+  ],
+  "button": "Send message",
+  "photo": "assets/img/photos/girl",
+  "photo_alt": "A small girl in a pink dress and blue sandals stands in a yard and smiles shyly at the camera.",
+  "caption": "Photograph: APED."
 }

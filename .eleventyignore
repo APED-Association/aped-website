@@ -1,4 +1,10 @@
+_src/
+_shots/
+_work/
+tools/
+node_modules/
 README.md
 GUIDE.md
-feedback/
+PLAN.md
+static/
 _site/

@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+{% from "macros.njk" import arrow %}
+<article>
+  <header class="ph ph--plain">
+    <div class="ph__copy">
+      <p class="kicker"><a href="{{ 'news/' | u }}" style="text-decoration:none">News</a> · <time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time></p>
+      <h1 class="display" style="max-width:900px">{{ title }}</h1>
+      {% if summary %}<p class="lead">{{ summary }}</p>{% endif %}
+    </div>
+  </header>
+  {% if thumbnail %}<div class="wrap"><img src="{{ thumbnail | u }}" width="700" height="307" alt="{{ thumbnail_alt }}" style="width:100%;max-width:800px" fetchpriority="high"></div>{% endif %}
+  <div class="sec" style="padding-top:72px">
+    <div class="wrap">
+      <div class="article">{{ content | safe }}</div>
+      <div class="article hairtop" style="margin-top:56px;padding-top:32px">
+        <h2 class="h3" style="margin:0 0 12px">{{ news.article_cta.title }}</h2>
+        <p class="small" style="font-size:16px">{{ news.article_cta.text }}</p>
+        <p style="margin-top:24px"><a class="btn" href="{{ site.donate_url }}" target="_blank" rel="noopener">{{ news.article_cta.button }} {{ arrow() }}</a></p>
+      </div>
+    </div>
+  </div>
+</article>

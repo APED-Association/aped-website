@@ -1,0 +1,40 @@
+---
+layout: base.njk
+permalink: /contact/
+eleventyComputed:
+  title: "{{ contact.seo_title }}"
+  description: "{{ contact.seo_description }}"
+---
+{% from "macros.njk" import img, pic, arrow, pagehead %}
+{% set c = contact %}
+{{ pagehead(c.label, c.title, c.text, c.photo, c.photo_alt, c.caption) }}
+<section class="sec" aria-label="Contact details and form">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a" data-reveal="left">
+      <ul class="list">
+        <li><span><strong>{{ c.email_label }}</strong><br><a href="mailto:{{ site.email }}">{{ site.email }}</a></span></li>
+        <li><span><strong>{{ c.whatsapp_label }}</strong><br><a href="{{ site.whatsapp_url }}" rel="noopener" target="_blank">{{ site.whatsapp }}</a></span></li>
+        <li><span><strong>{{ c.location_label }}</strong><br>{{ c.location }}</span></li>
+        <li><span><strong>{{ c.linkedin_label }}</strong><br><a href="{{ site.linkedin_url }}" rel="noopener" target="_blank">{{ c.linkedin }}</a></span></li>
+        <li><span><strong>{{ c.donorbox_label }}</strong><br><a href="{{ site.donate_url }}" target="_blank" rel="noopener">{{ c.donorbox }}</a></span></li>
+      </ul>
+      <div style="margin-top:40px;padding-top:24px;border-top:2px solid var(--lat)">
+        <p style="font-weight:700;margin-bottom:6px">{{ c.recruiting.title }}</p>
+        <p class="small">{{ c.recruiting.text }} <a href="mailto:{{ site.email }}?subject={{ c.recruiting.subject | urlencode }}">{{ site.email }}</a> with the subject “{{ c.recruiting.subject }}”.</p>
+      </div>
+    </div>
+    <div class="split__b" data-reveal="right">
+      <h2 class="h3" style="margin-bottom:24px">{{ c.form_title }}</h2>
+      <form class="form" data-ls-form="sasSFAjhpuCETRtYPSMq" novalidate>
+        <input type="text" name="_hp" tabindex="-1" autocomplete="off" aria-hidden="true" data-ls-field="_hp" class="hp">
+        <div><label for="c-name">Your name</label><input id="c-name" type="text" name="Name" data-ls-field="name" autocomplete="name" required></div>
+        <div><label for="c-email">Email</label><input id="c-email" type="email" name="Email" data-ls-field="email" autocomplete="email" required></div>
+        <fieldset style="border:0;margin:0;padding:0"><legend>I am a</legend>
+          <div class="chips">{% for r in c.roles %}<label><input type="radio" name="I am a" value="{{ r }}" data-ls-field="role"{% if loop.first %} checked{% endif %}><span>{{ r }}</span></label>{% endfor %}</div>
+        </fieldset>
+        <div><label for="c-msg">Message</label><textarea id="c-msg" name="Message" data-ls-field="message" required></textarea></div>
+        <div><button class="btn" type="submit">{{ c.button }}</button></div>
+      </form>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,41 @@
+---
+layout: base.njk
+permalink: /donate/
+eleventyComputed:
+  title: "{{ donate.seo_title }}"
+  description: "{{ donate.seo_description }}"
+---
+{% from "macros.njk" import img, pic, arrow, pagehead %}
+{% set d = donate %}
+{{ pagehead(d.hero.label, d.hero.title, d.hero.text, d.hero.image, d.hero.image_alt, "", true, d.cta, site.donate_url) }}
+<p class="wrap note" style="margin-top:14px;text-align:right">{{ d.hero.caption }}</p>
+
+<section class="sec" style="padding-top:88px" aria-labelledby="tiers-title">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a">
+      <p class="kicker">{{ d.goal_label }}</p>
+      <p class="money" style="font-size:clamp(48px,4.45vw,64px);color:var(--lat);margin-top:18px">{{ site.campaign.milestone_amount }}</p>
+      <p style="font-weight:700;margin-top:12px">{{ d.total_label }}: {{ site.campaign.total_amount }}</p>
+      <p class="body" style="margin-top:24px;color:var(--muted)">{{ d.secure_note }}</p>
+      <p class="body" style="margin-top:14px;color:var(--muted)">{{ d.wire | inline | safe }}</p>
+    </div>
+    <div class="split__b">
+      <h2 class="kicker" id="tiers-title">{{ d.tiers_label }}</h2>
+      <ul class="tiers" style="max-width:none" data-reveal="steps">{% for t in d.tiers %}<li><b>{{ t.amount }}</b><span>{{ t.text }}</span></li>{% endfor %}</ul>
+      <a class="btn btn--wide" style="margin-top:28px" href="{{ site.donate_url }}" target="_blank" rel="noopener">{{ d.cta }} {{ arrow() }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper" aria-labelledby="trust-title">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a" data-reveal="head">
+      <h2 class="h2">{{ d.partnership.title }}</h2>
+      <p class="lead">{{ d.partnership.text }}</p>
+    </div>
+    <div class="split__b">
+      <h2 class="kicker" id="trust-title">{{ d.trust_title }}</h2>
+      <ul class="list" style="margin-top:18px">{% for x in d.trust %}<li><i>{{ loop.index | pad2 }}</i>{{ x }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>

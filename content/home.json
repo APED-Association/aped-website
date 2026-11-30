@@ -1,89 +1,372 @@
 {
+  "seo_title": "Lay the Foundation of the Kpotamé Community Health Center",
+  "seo_description": "Families in 17 villages around Kpotamé, Togo, travel up to 40 km for basic care. The community gave the land and cleared it. Become a founding partner of their community health center for women and children.",
   "hero": {
-    "badge": "Est. 1998 · Avé Prefecture, Togo",
-    "headline": "Every child deserves a chance to thrive.",
-    "highlight": "chance",
-    "paragraph": "Become the partner who changes what's possible. In the Avé Prefecture of Togo, 18,000 people are waiting for their first health center. Education is within reach. Girls are ready to lead. All that's missing is you.",
-    "primary_button": "Become a Partner",
-    "secondary_button": "Our Story",
-    "photo_top": "/assets/photos/pediatric-consultation.webp",
-    "caption_top": "Pediatric Care — Avé Prefecture",
-    "photo_bottom": "/assets/photos/construction-site.webp",
-    "caption_bottom": "Health Center Construction"
+    "kicker": "Kpotamé, Assahoun, Togo",
+    "headline": "The nearest care is up to 40 km down this road.",
+    "text": "The people of Kpotamé have given the land and cleared it. Become the founding partner who lays the foundation of a health center for 18,000 people in 17 villages.",
+    "cta": "Lay the foundation",
+    "urgency": "$41,522 lays it. For 18,000 people in 17 villages.",
+    "route_from": "Kpotamé",
+    "route_to": "Nearest care",
+    "route_to_short": "Care",
+    "route_big": "40 km",
+    "route_small": "about 25 miles",
+    "route_note": "for basic care, at most",
+    "photo": "assets/img/photos/mother-road",
+    "photo_mobile": "assets/img/photos/mother-road-m",
+    "photo_alt": "A mother carries her baby along a dirt path between green fields and trees, on the road to Agbatehe village.",
+    "caption": "A mother carrying her baby on the road to Agbatehe village. Photograph: APED.",
+    "text_short": "Kpotamé has given the land and cleared it. Become the founding partner who lays the foundation."
   },
-  "stats": [
-    { "number": "18,000+", "label": "People Served" },
-    { "number": "17", "label": "Villages Reached" },
-    { "number": "{years} yrs", "label": "In the Field" },
-    { "number": "$450K", "label": "Health Center Goal" }
-  ],
   "story": {
-    "label": "Our Story",
-    "title": "Born from a refusal to stand by",
-    "paragraph": "It all began with a feeling that something wasn't right. Too many children were growing up without protection, without support, without access to education or health care. A group of young people from Avé decided they could no longer do nothing.",
-    "quote": "The people of Kpotamé are not waiting for help — they are inviting you into partnership, not dependency.",
-    "button": "Read the Full Story",
-    "photo_1": "/assets/photos/sewing-apprentice.webp",
-    "photo_2": "/assets/photos/children-school.webp",
-    "photo_3": "/assets/photos/hair-salon.webp",
-    "photo_4": "/assets/photos/school-field.webp"
+    "kicker": "In her own words",
+    "quote": "For pregnant women like us, the nearest health center is far away. Sometimes, we give birth along the way.",
+    "quote_source": "Mawunyo, in her video testimony to APED, on the journey to the nearest health center and the emergency transfer to a hospital.",
+    "video": "assets/video/testimony-mawunyo-en.mp4",
+    "poster": "assets/img/photos/testimony-poster-360.webp",
+    "video_label": "Watch Mawunyo, 56 s",
+    "video_note": "Plays muted with English subtitles. Tap the button for sound.",
+    "video_alt": "Mawunyo, holding her baby, speaks to the camera in a garden, with English subtitles.",
+    "kokou_quote": "No mother should give birth on a roadside. Not 40 km from help.",
+    "kokou_name": "Kokou Delali Kodjovi-Numado, Executive Director, APED",
+    "field_kicker": "The answer is already on the ground",
+    "field_title": "This is the field. The people of Kpotamé gave it, and it is cleared.",
+    "field_text": "Not dependency. An invitation to build it with them.",
+    "field_photo": "assets/img/photos/field-tall",
+    "field_photo_mobile": "assets/img/photos/field-wide",
+    "field_alt": "A cleared field of red earth with tire tracks and a shallow trench, trees and thatched roofs behind.",
+    "field_caption": "A cleared field of red earth. Photograph: APED."
   },
-  "programs": {
-    "label": "What We Do",
-    "title": "Four pillars of community transformation",
-    "intro": "Our programs are interconnected — a child in school, a mother with skills, a family with healthcare, a community with a voice.",
+  "change": {
+    "kicker": "The same road, two endings",
+    "title": "Today, a mother sets out and hopes she is in time.",
+    "lead": "Families in 17 villages travel up to 40 kilometers (about 25 miles) for basic care. When labor starts there is no health center to walk to, only the road.",
+    "old_label": "Today",
+    "old_points": [
+      "Up to 40 km on the road for basic care",
+      "Births along the way",
+      "Emergency transfers that come too late"
+    ],
+    "new_label": "With the center",
+    "new_points": [
+      "Prenatal care, a delivery room and a maternity ward in Assahoun",
+      "A pediatric ward for sick children, seen the same day",
+      "A lab and a pharmacy under the same roof"
+    ],
+    "next": "Scroll to see what your gift builds on that field"
+  },
+  "flyover": {
+    "title": "How your gift builds the health center",
+    "kicker": "How your gift builds it",
+    "impression": "Artist's impression, not yet built",
+    "credit": "Based on the plans and 3D perspectives by Komi Joli Tigoe, building technician. Used with his written authorization.",
+    "video": "assets/video/flyover-1920.mp4",
+    "video_mobile": "assets/video/flyover-960.mp4",
+    "poster": "assets/img/flyover/00-poster-1280.webp",
+    "poster_mobile": "assets/img/flyover/00-poster-sq-960.webp",
+    "phases": [
+      {
+        "number": "01",
+        "name": "Dig and pour the foundations",
+        "short": "Foundations",
+        "line": "This campaign: **$41,522** lays them.",
+        "still": "assets/img/flyover/01-foundations",
+        "alt": "Artist's impression: an excavator digs the footing trenches on the cleared field, steel bars are laid across the whole floor, and a mixer truck pours the concrete foundation as one solid slab."
+      },
+      {
+        "number": "02",
+        "name": "Raise the walls",
+        "short": "Walls",
+        "line": "$500 gifts help raise the walls.",
+        "still": "assets/img/flyover/02-walls",
+        "alt": "Artist's impression: block walls rising room by room on the concrete slab, with openings for windows and doors."
+      },
+      {
+        "number": "03",
+        "name": "Lay the roof",
+        "short": "Roof",
+        "line": "$1,000 gifts help put on the roof.",
+        "still": "assets/img/flyover/03-roof",
+        "alt": "Artist's impression: the steel roof frame goes up over the walls, then the red tiles, with the raised gable."
+      },
+      {
+        "number": "04",
+        "name": "Open the doors",
+        "short": "Doors open",
+        "line": "Equipment and trained staff.",
+        "still": "assets/img/flyover/04-doors",
+        "alt": "Artist's impression: the finished health center from the front, white walls, red roof, columned porch, red cross sign and a paved forecourt."
+      }
+    ],
+    "cta": "Lay the foundation",
+    "cta_note": "Phase 01 is this campaign. Walls, roof and open doors follow as founding partners join.",
+    "static_intro": "The health center, phase by phase, from dig to open doors. Artist's impression, not yet built.",
+    "sign": {
+      "label": "Construction site",
+      "name": "Kpotamé Community Health Center, for mothers and children",
+      "owner": "APED Association, Togo",
+      "plans": "Komi Joli Tigoe, building technician"
+    }
+  },
+  "holds": {
+    "kicker": "What the center holds",
+    "title": "Care close to home, the same day.",
+    "text": "Every room on his plan has a purpose a mother will feel. These are the rooms the foundation carries.",
+    "plan": "assets/img/drawings/floor-plan",
+    "plan_alt": "Floor plan of the health center: wards along the top, consultation rooms down the left side, a patio in the middle, the lab and pharmacy on the right.",
+    "sheet_title": "Floor plan",
+    "credit_note": "English labels added in place of his French room names; his lines and dimensions unchanged.",
     "items": [
-      { "icon": "📚", "color": "edu", "title": "Education & Sponsorship", "text": "Supporting underprivileged children with family sponsorship programs to ensure school access and long-term retention.", "link_label": "Learn more →", "link_to": "about" },
-      { "icon": "🏥", "color": "health", "title": "Rural Healthcare", "text": "Building the Kpotamé Health Center for Women & Children to bring maternal, pediatric, and emergency care to 18,000+ people.", "link_label": "Learn more →", "link_to": "project" },
-      { "icon": "✂️", "color": "women", "title": "Girls & Women's Empowerment", "text": "Vocational training in sewing, hairdressing, and entrepreneurship — equipping young women to build independent futures.", "link_label": "Learn more →", "link_to": "involve" },
-      { "icon": "🤝", "color": "civic", "title": "Civic Education", "text": "Community awareness, village assemblies, and civic engagement to build active, informed, and resilient communities.", "link_label": "Learn more →", "link_to": "" }
+      {
+        "title": "Mothers give birth with skilled hands nearby",
+        "text": "A delivery room, a midwife's office and a maternity ward, a short walk away instead of a long road."
+      },
+      {
+        "title": "Pregnancies are followed, not left to chance",
+        "text": "A prenatal consultation room, with samples taken and analyzed in the center's own lab."
+      },
+      {
+        "title": "A sick child is seen the day symptoms start",
+        "text": "A pediatric ward and consultation rooms, so a fever is treated before it becomes an emergency."
+      },
+      {
+        "title": "Medicine is down the hall",
+        "text": "A pharmacy and its storeroom in the same building as the care."
+      }
+    ],
+    "rooms": [
+      {
+        "name": "Maternity ward",
+        "x": 15.5,
+        "y": 13.8,
+        "key": true
+      },
+      {
+        "name": "Pediatric ward",
+        "x": 42.8,
+        "y": 12.0,
+        "key": true
+      },
+      {
+        "name": "Men's ward",
+        "x": 78.2,
+        "y": 11.8,
+        "key": false
+      },
+      {
+        "name": "Women's ward",
+        "x": 80.2,
+        "y": 30.6,
+        "key": false
+      },
+      {
+        "name": "Delivery room",
+        "x": 12.4,
+        "y": 33.8,
+        "key": true
+      },
+      {
+        "name": "Staff room",
+        "x": 45.5,
+        "y": 32.6,
+        "key": false
+      },
+      {
+        "name": "Midwife",
+        "x": 13.4,
+        "y": 51.9,
+        "key": true
+      },
+      {
+        "name": "Nurse",
+        "x": 8.6,
+        "y": 59.7,
+        "key": false
+      },
+      {
+        "name": "Consultation",
+        "x": 13.0,
+        "y": 68.7,
+        "key": false
+      },
+      {
+        "name": "Office",
+        "x": 13.2,
+        "y": 77.8,
+        "key": false
+      },
+      {
+        "name": "Minor procedures",
+        "x": 11.5,
+        "y": 85.5,
+        "key": false
+      },
+      {
+        "name": "Store",
+        "x": 33.7,
+        "y": 53.2,
+        "key": false
+      },
+      {
+        "name": "Prenatal consultation",
+        "x": 48.0,
+        "y": 53.1,
+        "key": true
+      },
+      {
+        "name": "Patio",
+        "x": 44.3,
+        "y": 66.0,
+        "key": false
+      },
+      {
+        "name": "Sample collection",
+        "x": 76.3,
+        "y": 56.8,
+        "key": false
+      },
+      {
+        "name": "Lab",
+        "x": 89.4,
+        "y": 53.6,
+        "key": true
+      },
+      {
+        "name": "Pharmacy store",
+        "x": 77.0,
+        "y": 66.2,
+        "key": false
+      },
+      {
+        "name": "Waiting area",
+        "x": 38.6,
+        "y": 82.0,
+        "key": false
+      },
+      {
+        "name": "Care room",
+        "x": 60.9,
+        "y": 85.5,
+        "key": false
+      },
+      {
+        "name": "Pharmacy",
+        "x": 85.8,
+        "y": 81.1,
+        "key": true
+      },
+      {
+        "name": "Veranda",
+        "x": 85.6,
+        "y": 95.2,
+        "key": false
+      }
+    ],
+    "link": "See every drawing"
+  },
+  "proof": {
+    "kicker": "Since 1998",
+    "title": "{years} years at work in the Avé Prefecture.",
+    "text": "APED is a Togolese nonprofit founded on 18 October 1998 by young people from Avé who refused to stand by. The health center is the next step of work that already reaches children, women and whole households.",
+    "figures_label": "Impact 2023 to 2025",
+    "figures": [
+      {
+        "number": "450+",
+        "label": "Children supported through education",
+        "note": "256 of them girls"
+      },
+      {
+        "number": "120",
+        "label": "Sanitation facilities built",
+        "note": ""
+      },
+      {
+        "number": "170+",
+        "label": "Women in health and empowerment programs",
+        "note": ""
+      },
+      {
+        "number": "600+",
+        "label": "Households reached through WASH",
+        "note": ""
+      },
+      {
+        "number": "74%",
+        "label": "Average program implementation rate",
+        "note": ""
+      }
+    ],
+    "photo": "assets/img/photos/consultation",
+    "photo_alt": "A nurse in a white uniform examines a small boy while his mother holds him, in a clinic room.",
+    "caption": "A pediatric consultation. Photograph: APED.",
+    "button": "See the impact report"
+  },
+  "beyond": {
+    "kicker": "Beyond the center",
+    "title": "The health center is one part of the work.",
+    "text": "APED also keeps children in school, builds sanitation for whole households and trains young women in a trade. These are real apprentices in APED's sewing and hairdressing programs.",
+    "photos": [
+      {
+        "image": "assets/img/photos/sewing-pink-cloth",
+        "alt": "A young woman smiles as she sews bright pink patterned cloth on a treadle sewing machine.",
+        "caption": "A sewing apprentice at her machine."
+      },
+      {
+        "image": "assets/img/photos/hairdressing-apprentice",
+        "alt": "A hairdressing apprentice styles a client's hair in a small salon with turquoise walls.",
+        "caption": "A hairdressing apprentice with a client."
+      },
+      {
+        "image": "assets/img/photos/sewing-apprentice",
+        "alt": "A young woman in a white top sews patterned fabric at a sewing machine in a busy workshop.",
+        "caption": "Sewing in the workshop."
+      },
+      {
+        "image": "assets/img/photos/hair-salon",
+        "alt": "A busy hair salon: women and apprentices at work in front of a long mirror.",
+        "caption": "A salon at work."
+      }
+    ],
+    "photo_credit": "Photographs: APED.",
+    "programs": [
+      {
+        "title": "Education and sponsorship",
+        "text": "Family sponsorship that keeps children in school: enrolled, staying, finishing."
+      },
+      {
+        "title": "Maternal and child health",
+        "text": "Prenatal and postnatal follow-up today, and the Kpotamé Community Health Center tomorrow."
+      },
+      {
+        "title": "Water, sanitation and hygiene",
+        "text": "Sanitation facilities, clean water and hygiene for households."
+      },
+      {
+        "title": "Girls' and women's empowerment",
+        "text": "Apprenticeships in sewing and hairdressing, so a young woman leaves with a trade she owns."
+      }
     ]
   },
-  "impact": {
-    "label": "Impact 2023 – 2025",
-    "title": "Three years. Real numbers. Real lives.",
-    "intro": "Across education, health, WASH, and women's empowerment — measurable change in rural Togo.",
-    "items": [
-      { "number": "450", "unit": "+", "label": "Children Supported\nThrough Education", "note": "256 of them girls" },
-      { "number": "170", "unit": "+", "label": "Women in Health &\nEmpowerment Programs", "note": "" },
-      { "number": "600", "unit": "+", "label": "Households Reached\nThrough WASH", "note": "" },
-      { "number": "74", "unit": "%", "label": "Average Program\nImplementation Rate", "note": "" }
-    ],
-    "button": "See the Full Impact Report →"
+  "team": {
+    "kicker": "The people behind the work",
+    "title": "Led by people who live in the communities they serve.",
+    "link": "About APED and the team"
   },
-  "spotlight": {
-    "label": "Flagship Project",
-    "title": "Rural Health Center for Women & Children — Kpotamé",
-    "text": "In this cluster of 17 villages, more than 18,000 people travel up to 40 km for basic care. We are changing that — together.",
-    "photo": "/assets/photos/construction-site.webp",
-    "progress_title": "Foundation Phase Progress",
-    "milestones": [
-      { "status": "done", "title": "Site preparation complete", "detail": "Land contributed by the Kpotamé community" },
-      { "status": "active", "title": "Foundation phase — Active", "detail": "Raising {goal} to lay the foundation" },
-      { "status": "pending", "title": "Structure & roofing", "detail": "Pending funding milestone" },
-      { "status": "pending", "title": "Equipment, staffing & inauguration", "detail": "Follows the foundation, walls and roof" }
-    ],
-    "button": "See Full Project Details"
-  },
-  "testimonials": {
-    "label": "Voices from the Field",
-    "title": "Partnership in action",
-    "items": [
-      { "quote": "Every day, families face preventable risks. Mothers giving birth without skilled care. Children treated too late for malaria. APED is working to change this reality — and they're doing it the right way, with and for the community.", "initials": "KK", "name": "Kokou Delali KODJOVI-NUMADO", "role": "Founder & Executive Director, APED" },
-      { "quote": "The apprenticeship program changed my life. I now have my own salon and can provide for my children. APED gave me the skills and the confidence to stand on my own.", "initials": "A", "name": "Apprentice Graduate", "role": "Hairdressing Program, Avé Prefecture" },
-      { "quote": "When a mother no longer walks 20 km for care, when a child can be treated the same day symptoms begin — an entire community changes. That is what we are building together.", "initials": "SN", "name": "Senyo KODJOVI-NUMADO", "role": "Program Officer, APED" }
-    ]
-  },
-  "action": {
-    "label": "Take Action Today",
-    "title": "The foundation won't lay itself.\nBe part of what comes next.",
-    "text": "Every contribution — $25 or $5,000 — is tracked, reported, and felt by real families in Kpotamé.",
-    "donate_button": "Donate Now →",
-    "volunteer_button": "Volunteer with APED"
-  },
-  "newsletter": {
-    "title": "Stay close to the mission.",
-    "text": "Quarterly updates, field stories, and project milestones, delivered to you.",
-    "button": "Keep me posted"
+  "ask": {
+    "kicker": "Laying the Foundation",
+    "title": "Become a founding partner.",
+    "lead": "The people of Kpotamé gave the land. You lay the first stone of their health center.",
+    "amount_line": "lays the foundation. Milestone 1 of the {total} health center.",
+    "cta": "Lay the foundation",
+    "secure": "Secure checkout on Donorbox. You choose the amount and confirm it on the next screen. Gifts to APED are not tax-deductible in the United States at this time.",
+    "trust": "At work in the Avé Prefecture since 1998. Quarterly photo and video updates from Kpotamé.",
+    "other": "Giving as a company, a foundation or by wire transfer? Write to [info@apedassociation.org](mailto:info@apedassociation.org).",
+    "scene_kicker": "04 Doors open",
+    "scene_title": "Care in Assahoun, not 40 km away.",
+    "scene_text": "Kpotamé Community Health Center for Women & Children, Assahoun, Commune Avé 1. Doors open with equipment and trained staff.",
+    "image": "assets/img/renders/finished-forecourt",
+    "image_alt": "3D perspective of the finished health center from the front: white walls, a red tiled roof, a round window in the gable, lit wall lamps, the Centre de Santé sign between two red crosses and a paved forecourt.",
+    "image_credit": "3D perspective by Komi Joli Tigoe, building technician. Used with his written authorization. Colors adapted for a light page. Not yet built."
   }
 }

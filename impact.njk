@@ -1,0 +1,78 @@
+---
+layout: base.njk
+permalink: /impact/
+eleventyComputed:
+  title: "{{ impact.seo_title }}"
+  description: "{{ impact.seo_description }}"
+---
+{% from "macros.njk" import img, pic, arrow, pagehead, ctaband, testimony %}
+{% set i = impact %}
+{{ pagehead(i.hero.label, i.hero.title, i.hero.text, i.hero.photo, i.hero.photo_alt, i.hero.caption) }}
+
+<section class="sec" style="padding-top:96px" aria-label="Impact figures">
+  <div class="wrap"><ul class="figs" style="margin-top:0" data-reveal="steps">{% for f in i.figures %}<li><b>{{ f.number }}</b><span>{{ f.label }}</span></li>{% endfor %}</ul></div>
+</section>
+
+<section class="sec sec--paper" aria-labelledby="perf-title">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a" data-reveal="head">
+      <p class="kicker">{{ i.performance.label }}</p>
+      <h2 class="h2" id="perf-title">{{ i.performance.title }}</h2>
+      <p class="lead">{{ i.performance.text }}</p>
+    </div>
+    <div class="split__b" data-reveal="right">
+      <ul class="perf">{% for s in i.performance.sectors | byRateDesc %}<li><p class="t">{{ s.name }}<small>{{ s.achieved }} of {{ s.planned }} planned</small></p><div class="b" role="img" aria-label="{{ s.rate }} percent achieved"><i style="width:{{ s.rate }}%"></i></div><p class="r">{{ s.rate }}%</p></li>{% endfor %}</ul>
+    </div>
+    <ul style="grid-column:1/-1;margin-top:72px" class="cards3 cards2">
+      {% for x in i.insights %}<li><h3 class="h3">{{ x.title }}</h3><p class="body" style="color:var(--muted)">{{ x.text }}</p></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="comm-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__a" data-reveal="head"><p class="kicker">{{ i.community.label }}</p><h2 class="h2" id="comm-title">{{ i.community.title }}</h2></div>
+      <figure class="photo split__b">{{ pic(i.community.photo, i.community.photo_alt, "(max-width:900px) 100vw, 48vw") }}<figcaption>{{ i.community.caption }}</figcaption></figure>
+    </div>
+    <ul class="areas" style="margin-top:72px">{% for ar in i.community.areas %}<li><h3>{{ ar.title }}</h3><ul>{% for pt in ar.points %}<li>{{ pt }}</li>{% endfor %}</ul></li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="sec sec--stage" aria-labelledby="tm-title">
+  <div class="wrap split">
+    <div class="split__a">
+      <p class="kicker">{{ i.testimony.label }}</p>
+      <h2 class="h2" id="tm-title">{{ i.testimony.title }}</h2>
+      <p class="lead">{{ i.testimony.text }}</p>
+    </div>
+    <div class="split__b split__b--vid" data-reveal="right">
+      {{ testimony(i.testimony) }}
+      <div><p class="vid__label">{{ i.testimony.video_label }}</p><p class="vid__note">Plays muted with English subtitles. Tap the button for sound.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-label="Challenges and outlook">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a" style="grid-column:1/span 6">
+      <p class="kicker">{{ i.challenges.label }}</p>
+      <h2 class="h3" style="margin:14px 0 24px">{{ i.challenges.title }}</h2>
+      <ul class="list">{% for x in i.challenges.items %}<li><i>{{ loop.index | pad2 }}</i>{{ x }}</li>{% endfor %}</ul>
+    </div>
+    <div class="split__b" style="grid-column:7/span 6">
+      <p class="kicker">{{ i.outlook.label }}</p>
+      <h2 class="h3" style="margin:14px 0 24px">{{ i.outlook.title }}</h2>
+      <ul class="list">{% for x in i.outlook.items %}<li><i>{{ loop.index | pad2 }}</i>{{ x }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper" aria-labelledby="why-title">
+  <div class="wrap split" style="align-items:start">
+    <div class="split__a"><p class="kicker">{{ i.why.label }}</p><h2 class="h2" id="why-title">{{ i.why.title }}</h2></div>
+    <div class="split__b"><ul class="list">{% for x in i.why.reasons %}<li><i>{{ loop.index | pad2 }}</i>{{ x }}</li>{% endfor %}</ul></div>
+  </div>
+</section>
+
+{{ ctaband("The Kpotamé Community Health Center comes next.", "Milestone one is the foundation: **" + site.campaign.milestone_amount + "**.", i.why.primary_button, site.donate_url, i.why.secondary_button, 'contact/' | u) }}

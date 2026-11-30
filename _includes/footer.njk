@@ -1,1 +1,30 @@
-<footer style="background:var(--gray-900);padding:40px 80px"><div class="footer-bottom" style="border:none;padding:0"><p>© {{ year }} {{ site.footer_text }}</p><a {% if standalone %}href="/"{% else %}href="#" onclick="showPage('home')"{% endif %} style="color:rgba(255,255,255,0.35);font-size:13px;text-decoration:none">← Back to Home</a></div></footer>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__news">
+        <h2>{{ site.newsletter.title }}</h2>
+        <p>{{ site.newsletter.text }}</p>
+        <form class="form form--inline" data-ls-form="lwq6BdFgS6AoJDZUUkNE" data-thanks="{{ 'thanks/' | u }}" novalidate>
+          <input type="text" name="_hp" tabindex="-1" autocomplete="off" aria-hidden="true" data-ls-field="_hp" class="hp">
+          <label class="sr" for="nl-email">Email address</label>
+          <input id="nl-email" type="email" name="Email" data-ls-field="email" placeholder="{{ site.newsletter.placeholder }}" autocomplete="email" required>
+          <button class="btn" type="submit">{{ site.newsletter.button }}</button>
+        </form>
+      </div>
+      <nav class="foot__nav" aria-label="Footer">
+        <ul>
+          <li><a href="{{ '' | u }}">Home</a></li>
+          {% for item in site.menu %}<li><a href="{{ item.url | u }}">{{ item.label }}</a></li>{% endfor %}
+          <li><a href="{{ 'donate/' | u }}">Gift levels</a></li>
+          <li><a href="{{ site.donate_url }}" target="_blank" rel="noopener">Give on Donorbox</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot__base">
+      <img class="logo-disc" src="{{ site.logo | u }}" width="56" height="53" alt="" loading="lazy">
+      <p class="l">{{ site.footer_line }}</p>
+      <p>{{ site.location }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p>{{ site.credit }} · © {{ year }} {{ site.footer_text }}</p>
+    </div>
+  </div>
+</footer>
