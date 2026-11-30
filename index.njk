@@ -15,7 +15,7 @@ preload:
     sizes: "44vw"
     media: "(min-width:901px)"
 ---
-{% from "macros.njk" import img, pic, arrow, floorplan, testimony %}
+{% from "macros.njk" import img, pic, plain, arrow, floorplan, testimony %}
 {% set h = home.hero %}
 {# ============ ATTENTION: a mother on the road ============ #}
 <section class="hero" aria-labelledby="hero-title">
@@ -42,9 +42,9 @@ preload:
   </div>
   <figure class="hero__media">
     <picture>
-      {% set mm = h.photo_mobile | meta %}{% set md = h.photo | meta %}
-      <source media="(max-width:900px)" srcset="{{ h.photo_mobile | srcset(mm.widths) }}" sizes="100vw" width="{{ mm.w }}" height="{{ mm.h }}">
-      <img src="{{ (h.photo + '-1100.webp') | u }}" srcset="{{ h.photo | srcset(md.widths) }}" sizes="44vw" width="{{ md.w }}" height="{{ md.h }}" alt="{{ h.photo_alt }}" fetchpriority="high">
+      {% if h.photo_mobile | isfile %}{% set mm = h.photo_mobile | dims %}{% else %}{% set mm = h.photo_mobile | meta %}{% endif %}
+      <source media="(max-width:900px)" srcset="{% if h.photo_mobile | isfile %}{{ h.photo_mobile | u }}{% else %}{{ h.photo_mobile | srcset(mm.widths) }}{% endif %}" sizes="100vw"{% if mm %} width="{{ mm.w }}" height="{{ mm.h }}"{% endif %}>
+      {% if h.photo | isfile %}{{ plain(h.photo, h.photo_alt, "", true) }}{% else %}{% set md = h.photo | meta %}<img src="{{ (h.photo + '-1100.webp') | u }}" srcset="{{ h.photo | srcset(md.widths) }}" sizes="44vw" width="{{ md.w }}" height="{{ md.h }}" alt="{{ h.photo_alt }}" fetchpriority="high">{% endif %}
     </picture>
     <figcaption class="cap">{{ h.caption }}</figcaption>
   </figure>
@@ -73,8 +73,8 @@ preload:
   </div>
   </div>
   <figure class="story__field">
-    {% set fm = s.field_photo_mobile | meta %}
-    <img src="{{ (s.field_photo_mobile + '-1400.webp') | u }}" srcset="{{ s.field_photo_mobile | srcset(fm.widths) }}" sizes="100vw" width="{{ fm.w }}" height="{{ fm.h }}" alt="{{ s.field_alt }}" data-reveal="rise" loading="lazy" decoding="async">
+    {% if s.field_photo_mobile | isfile %}{% set fm = s.field_photo_mobile | dims %}{% else %}{% set fm = s.field_photo_mobile | meta %}{% endif %}
+    {% if s.field_photo_mobile | isfile %}<img src="{{ s.field_photo_mobile | u }}"{% if fm %} width="{{ fm.w }}" height="{{ fm.h }}"{% endif %} alt="{{ s.field_alt }}" data-reveal="rise" loading="lazy" decoding="async">{% else %}<img src="{{ (s.field_photo_mobile + '-1400.webp') | u }}" srcset="{{ s.field_photo_mobile | srcset(fm.widths) }}" sizes="100vw" width="{{ fm.w }}" height="{{ fm.h }}" alt="{{ s.field_alt }}" data-reveal="rise" loading="lazy" decoding="async">{% endif %}
     <span class="story__line" aria-hidden="true"></span>
     <figcaption class="story__fieldtext">
       <p class="kicker kicker--soft">{{ s.field_kicker }}</p>

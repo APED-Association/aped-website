@@ -1,8 +1,18 @@
 {# Responsive webp from <base>-<w>.webp. widths: list, largest last. #}
 {# pic: widths and true pixel size come from assets/img/manifest.json (tools/manifest.py) #}
+{# A plain uploaded file (ends in .jpg/.png/.webp, e.g. from Pages CMS) skips the size set and goes out as one <img>. #}
 {% macro pic(base, alt, sizes="100vw", cls="", eager=false) %}
+{%- if base | isfile -%}
+{{ plain(base, alt, cls, eager) }}
+{%- else -%}
 {%- set m = base | meta -%}
 {{ img(base, m.widths, alt, m.w, m.h, sizes, cls, eager) }}
+{%- endif -%}
+{%- endmacro %}
+
+{% macro plain(file, alt, cls="", eager=false) %}
+{%- set d = file | dims -%}
+<img{% if cls %} class="{{ cls }}"{% endif %} src="{{ file | u }}"{% if d %} width="{{ d.w }}" height="{{ d.h }}"{% endif %} alt="{{ alt }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}>
 {%- endmacro %}
 
 {% macro img(base, widths, alt, w, h, sizes="100vw", cls="", eager=false) %}
