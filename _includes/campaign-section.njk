@@ -31,15 +31,16 @@
 {%- if campaign.photo %}
           <img class="foundation-photo" src="{{ campaign.photo | asset }}" alt="{{ campaign.photo_alt }}" width="1600" height="1600" fetchpriority="high" decoding="async">
 {%- endif %}
-{%- if campaign.show_progress %}
 {%- if v.goal_unconfirmed %}
           <!-- NOT CONFIRMED: APED has not approved this goal figure ({{ v.goal_text }}, goal_mode {{ v.goal_mode }}). content/campaign.json has goal_confirmed: false. Do not publish until it is true. -->
 {%- endif %}
           <div class="foundation-card">
             <h3 class="foundation-card-kicker">{{ campaign.progress_title }}<span>Stage {{ v.stage }} of {{ v.stages }}</span></h3>
+{%- if campaign.show_progress %}
             <p class="foundation-raised"><strong>{{ v.raised_text }}</strong> {{ campaign.raised_label }}</p>
             <div class="foundation-bar" role="progressbar" aria-label="{{ campaign.progress_title }}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ v.filled }}"><span style="width:{{ v.filled }}%"></span></div>
-            <p class="foundation-goal"><span>{{ v.percent_funded }}% funded</span><span{% if v.goal_unconfirmed %} data-unconfirmed="goal"{% endif %}>{{ campaign.goal_label }} <strong>{{ v.goal_text }}</strong></span></p>
+{%- endif %}
+            <p class="foundation-goal">{%- if campaign.show_progress %}<span>{{ v.percent_funded }}% funded</span>{%- endif %}<span{% if v.goal_unconfirmed %} data-unconfirmed="goal"{% endif %}>{{ campaign.goal_label }} <strong>{{ v.goal_text }}</strong></span></p>
 {%- if v.goal_basis %}
             <p class="foundation-basis">{{ v.goal_basis }}</p>
 {%- endif %}
@@ -50,7 +51,6 @@
             <a class="btn-primary foundation-cta" href="#choose-your-gift">{{ campaign.gift_link_label }}<span aria-hidden="true">&darr;</span></a>
 {%- endif %}
           </div>
-{%- endif %}
         </div>
       </div>
 

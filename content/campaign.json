@@ -16,7 +16,7 @@
   "goal_confirmed": true,
   "goal_note": "",
   "raised_usd": 0,
-  "show_progress": true,
+  "show_progress": false,
   "progress_title": "Foundation campaign",
   "goal_label": "Goal",
   "raised_label": "raised",
