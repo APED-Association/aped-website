@@ -240,6 +240,7 @@ preload:
 {% set a = home.ask %}
 <section class="ask" id="give" aria-labelledby="ask-title">
   <div class="ask__copy">
+    {% if a.event %}<p class="ask__event" style="font-weight:700;color:var(--lat);margin-bottom:12px">{{ a.event }}</p>{% endif %}
     <p class="kicker">{{ a.kicker }}</p>
     <h2 class="h2" id="ask-title">{{ a.title }}</h2>
     <p class="lead">{{ a.lead }}</p>
@@ -249,6 +250,7 @@ preload:
     <a class="btn btn--wide" href="{{ site.donate_url }}" target="_blank" rel="noopener">{{ a.cta }} {{ arrow() }}</a>
     <div class="ask__fine">
       <p>{{ a.secure }}</p>
+      {% if a.proof %}<p>{{ a.proof }}</p>{% endif %}
       <p>{{ a.trust }}</p>
       <p>{{ a.other | inline | safe }}</p>
     </div>
