@@ -1,13 +1,13 @@
 {
   "seo_title": "Our Project: Kpotamé Community Health Center",
-  "seo_description": "The Kpotamé Community Health Center for Women & Children in Assahoun, Togo: the plans, the cleared field, the four phases and how to become a founding partner.",
+  "seo_description": "The Kpotamé Community Health Center for Women & Children in Assahoun, Togo: the plans, the cleared field, the four phases, and how to become a founding partner.",
   "hero": {
     "label": "The health center",
     "title": "Kpotamé Community Health Center for Women & Children",
     "text": "Assahoun, Commune Avé 1. A health center for 18,000+ people in 17 villages who travel up to 40 kilometers (about 25 miles) for basic care today. A community that is not waiting: they gave the land, and they are building it with you.",
     "cta": "Lay the foundation",
     "image": "assets/img/renders/photo-corner",
-    "image_alt": "Artist's impression of the planned health center from the front corner, as a photograph: the columned entrance porch, white walls, a red tiled roof and the sign Centre de Santé between two red crosses.",
+    "image_alt": "Artist's impression of the planned health center from the front corner, as a photograph: the columned entrance porch, white walls, a red tiled roof, and the sign Centre de Santé between two red crosses.",
     "caption": "Artist's impression, made from the 3D perspective by Komi Joli Tigoe, building technician. Used with his written authorization. Not yet built."
   },
   "facts": [
@@ -148,7 +148,7 @@
         "h": 502,
         "title": "Section A-A",
         "text": "A cut across the building: the raised central gable with its round window, and the roof falling to either side.",
-        "alt": "Cross-section A-A of the building: wall heights, the raised central hall and the roof slopes in red.",
+        "alt": "Cross-section A-A of the building: wall heights, the raised central hall, and the roof slopes in red.",
         "ink": false,
         "reinked": true,
         "wide": true

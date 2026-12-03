@@ -59,7 +59,7 @@ eleventyComputed:
   <div class="wrap" data-reveal="head">
     <p class="kicker">{{ d.renders_title }}</p>
     <h2 class="h2" id="renders-title" style="margin-top:16px">How the finished center is meant to look.</h2>
-    <div class="renders" style="grid-template-columns:repeat(3,1fr)">
+    <div class="renders renders--3" style="grid-template-columns:repeat(3,1fr)">
       {% for r in d.renders %}<figure>{{ pic(r.image, r.alt, "(max-width:900px) 100vw, 30vw") }}<figcaption>{{ r.title }}</figcaption></figure>{% endfor %}
     </div>
     <p class="credit">{{ d.renders_note }}</p>

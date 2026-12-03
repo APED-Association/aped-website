@@ -1,6 +1,6 @@
 {
   "seo_title": "About APED: Our Story and Team",
-  "seo_description": "APED is a Togolese nonprofit founded on 18 October 1998 by young people from the Avé Prefecture. Our story, mission, values, territory and team.",
+  "seo_description": "APED is a Togolese nonprofit founded on 18 October 1998 by young people from the Avé Prefecture. Our story, mission, values, territory, and team.",
   "hero": {
     "label": "Our story",
     "title": "A Togolese nonprofit born from the communities it serves.",
@@ -36,14 +36,14 @@
   },
   "mission": {
     "label": "Our mission",
-    "title": "Simple, urgent and unwavering.",
-    "text": "To support underprivileged children by giving them access to education and essential health care. To walk alongside vulnerable communities, providing prevention, awareness and access to basic health services. To stand with girls and young women so they can improve their living conditions, find their place in society, and move forward with dignity, strength and hope."
+    "title": "Simple, urgent, and unwavering.",
+    "text": "To support underprivileged children by giving them access to education and essential health care. To walk alongside vulnerable communities, providing prevention, awareness, and access to basic health services. To stand with girls and young women so they can improve their living conditions, find their place in society, and move forward with dignity, strength, and hope."
   },
   "values_label": "What we hold to",
   "values": [
     {
       "title": "Education as a right",
-      "text": "Every child deserves school. Our family sponsorship programs make sure children do not just enroll: they stay, graduate and go further."
+      "text": "Every child deserves school. Our family sponsorship programs make sure children do not just enroll: they stay, graduate, and go further."
     },
     {
       "title": "Health as a foundation",
@@ -55,7 +55,7 @@
     },
     {
       "title": "Girls first",
-      "text": "Through vocational training, rights promotion and capacity building, we support girls into working life with dignity."
+      "text": "Through vocational training, rights promotion, and capacity building, we support girls into working life with dignity."
     },
     {
       "title": "Economic autonomy",
@@ -71,7 +71,7 @@
     "title": "Avé Prefecture, Maritime Region of Togo",
     "paragraphs": [
       "Our association works across about 1,146 km², home to nearly 120,000 people. This is where our actions come to life, close to the communities we serve.",
-      "Avé is divided into two municipalities across eight cantons. In each live families, children and young people facing many vulnerabilities. It is alongside them that we work every day."
+      "Avé is divided into two municipalities across eight cantons. In each live families, children, and young people facing many vulnerabilities. It is alongside them that we work every day."
     ],
     "groups": [
       {
@@ -97,6 +97,6 @@
   "team": {
     "label": "Our leadership",
     "title": "The people behind the mission.",
-    "text": "A team rooted in the Avé Prefecture, leading APED's work in education, health, WASH and women's empowerment."
+    "text": "A team rooted in the Avé Prefecture, leading APED's work in education, health, WASH, and women's empowerment."
   }
 }

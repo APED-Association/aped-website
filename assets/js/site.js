@@ -168,6 +168,12 @@
       v.addEventListener("volumechange", paint);
       paint();
       frame.appendChild(snd);
+      // phones: the native control bar sits over the burned-in subtitles, so it shows only while paused; a tap on the film pauses or plays
+      v.addEventListener("play", function () { v.controls = false; });
+      v.addEventListener("pause", function () { v.controls = true; });
+      v.addEventListener("click", function () { if (!v.controls) v.pause(); });
+      v.tabIndex = 0;
+      v.addEventListener("keydown", function (e) { if (e.key === " " || e.key === "Enter") { e.preventDefault(); v.paused ? v.play() : v.pause(); } });
       v.focus();
     });
   });

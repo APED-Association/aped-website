@@ -542,7 +542,7 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
   .drawer{top:64px}
   .brand img{width:36px;height:34px}
   .brand b{font-size:16px}
-  .top__give{min-width:0;min-height:40px;padding:0 20px}
+  .top__give{min-width:0;min-height:44px;padding:0 20px}
   .sec{padding:88px 0}
   .grid,.split,.cta-band .inner,.foot__top{display:block}
   .hero,.ph,.ask{display:flex;flex-direction:column;min-height:0}
@@ -650,6 +650,14 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
   .foot__nav{margin-top:44px}
   .foot__base{margin-top:48px}
   .stack-m>*+*{margin-top:40px}
+  .ph--plain{display:block}
+  .ph--plain .ph__copy{margin:0;max-width:none}
+  .cta-band .b{display:block!important;justify-self:stretch}
+  .cta-band .b .btn{display:flex;width:100%}
+  .cta-band .b .btn+.btn{margin-top:12px}
+  .grid>.quote{margin-top:22px}
+  .renders--3{grid-template-columns:1fr!important}
+  .list a{display:inline-block;padding:10px 0;margin:-10px 0}
 }
 .split__b--vid{display:flex;gap:24px;align-items:end}
 .split__b--vid .vid{flex:none}
