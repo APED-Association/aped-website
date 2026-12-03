@@ -26,7 +26,7 @@ None of these are failures of ambition. Change the arithmetic and girls stay in 
 
 A girl who stays in school does not hold that gain by herself. She becomes someone her household can lean on, and a reason things begin to shift in the village around her.
 
-Educated women are more likely to keep their own children healthy, to put younger siblings back in a classroom, and to earn and spend inside the local economy, and to interrupt a cycle of poverty that would otherwise repeat itself in the next generation. One school place, and the return spreads sideways through a household and outward through a village.
+Educated women are more likely to keep their own children healthy, to put younger siblings back in a classroom, to earn and spend inside the local economy, and to interrupt a cycle of poverty that would otherwise repeat itself in the next generation. One school place, and the return spreads sideways through a household and outward through a village.
 
 > "If we want stronger communities tomorrow, we must invest in girls today."
 >
@@ -57,7 +57,7 @@ Throughout, the principle stays the same one our partners hear on their first vi
 
 ## No Organization Does This Alone
 
-A girl finishing school is not the achievement of one association. It takes teachers who keep a place for her, community leaders who defend her right to sit in it, and local and national government, and partners abroad who believe a child's chances should not be decided by where she was born.
+A girl finishing school is not the achievement of one association. It takes teachers who keep a place for her, community leaders who defend her right to sit in it, local and national government, and partners abroad who believe a child's chances should not be decided by where she was born.
 
 That is the invitation. Not to rescue anyone. The families of Avé are not waiting to be rescued. It is to take a share in work that is already underway.
 
