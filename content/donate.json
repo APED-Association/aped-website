@@ -3,7 +3,7 @@
   "seo_description": "Six ways to lay the foundation of the Kpotamé Community Health Center for Women & Children, from $25 to a $5,000 founding gift. Secure through Donorbox.",
   "hero": {
     "label": "Give",
-    "title": "Become a founding partner.",
+    "title": "Become a Founding Partner.",
     "text": "Every gift, of any size, builds the Kpotamé Community Health Center and the future it will hold for 18,000 people in 17 villages. The foundation comes first. Gifts at the $500 and $1,000 levels help raise the walls and the roof.",
     "image": "assets/img/renders/finished-forecourt",
     "image_alt": "3D perspective of the finished health center from the front: white walls, a red tiled roof, a round window in the gable, the Centre de Santé sign between two red crosses and a paved forecourt.",
@@ -35,15 +35,15 @@
       "text": "Founding gift"
     }
   ],
-  "tiers_label": "Gift levels on Donorbox",
-  "cta": "Lay the foundation",
-  "secure_note": "Secure payment through Donorbox. You choose your amount, or any other amount, on the next screen. Gifts to APED are not tax-deductible in the United States at this time.",
+  "tiers_label": "Gift Levels on Donorbox",
+  "cta": "Lay the Foundation",
+  "secure_note": "Secure payment through Donorbox. Tap a gift level to start with that amount, or choose any amount on the next screen. Gifts to APED are not tax-deductible in the United States at this time.",
   "wire": "Prefer to send a wire transfer, or to give as a company or foundation? Write to [info@apedassociation.org](mailto:info@apedassociation.org) and we will send the banking details directly.",
   "partnership": {
-    "title": "Your partnership goes beyond the gift.",
+    "title": "Your Partnership Goes Beyond the Gift.",
     "text": "As a founding partner you receive quarterly photo and video updates from Kpotamé: real progress and real stories from the people the center is for. You become part of the founding story of this community's health center."
   },
-  "trust_title": "Why you can give with confidence.",
+  "trust_title": "Why You Can Give with Confidence.",
   "trust": [
     "APED was founded on 18 October 1998 and has worked in the Avé Prefecture ever since",
     "The community of Kpotamé gave two hectares of land, confirmed by a signed certificate of donation to APED",
@@ -51,7 +51,7 @@
     "Officially registered in Togo on 10 August 2000, No. 1073/MISD-SG-DAPSC-DSC, and published in the Journal Officiel de la République Togolaise on 16 August 2000",
     "Serving 18,000+ people across 17 villages"
   ],
-  "goal_label": "Milestone one: the foundation",
-  "total_label": "Health center goal",
+  "goal_label": "Milestone One: The Foundation",
+  "total_label": "Health Center Goal",
   "event": ""
 }

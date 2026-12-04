@@ -3,9 +3,9 @@
   "seo_description": "Families in 17 villages around Kpotamé, Togo, travel up to 40 km for basic care. The community gave the land and cleared it. Become a founding partner of their community health center for women and children.",
   "hero": {
     "kicker": "Kpotamé, Assahoun, Togo",
-    "headline": "The nearest care is up to 40 km down this road.",
+    "headline": "The Nearest Care Is Up to 40 km Down This Road.",
     "text": "The people of Kpotamé have given the land and cleared it. Become the founding partner who lays the foundation of a health center for 18,000 people in 17 villages.",
-    "cta": "Lay the foundation",
+    "cta": "Lay the Foundation",
     "urgency": "$41,522 lays it. For 18,000 people in 17 villages.",
     "route_from": "Kpotamé",
     "route_to": "Nearest care",
@@ -31,7 +31,7 @@
     "kokou_quote": "No mother should give birth on a roadside. Not 40 km from help.",
     "kokou_name": "Kokou Delali Kodjovi-Numado, Executive Director, APED",
     "field_kicker": "The answer is already on the ground",
-    "field_title": "This is the field. The people of Kpotamé gave it, and it is cleared.",
+    "field_title": "This Is the Field. The People of Kpotamé Gave It, and It Is Cleared.",
     "field_text": "Not dependency. An invitation to build it with them.",
     "field_photo": "assets/img/photos/field-tall",
     "field_photo_mobile": "assets/img/photos/field-wide",
@@ -40,7 +40,7 @@
   },
   "change": {
     "kicker": "The same road, two endings",
-    "title": "Today, a mother sets out and hopes she is in time.",
+    "title": "Today, a Mother Sets Out and Hopes She Is in Time.",
     "lead": "Families in 17 villages travel up to 40 kilometers (about 25 miles) for basic care. When labor starts there is no health center to walk to, only the road.",
     "old_label": "Today",
     "old_points": [
@@ -48,16 +48,16 @@
       "Births along the way",
       "Emergency transfers that come too late"
     ],
-    "new_label": "With the center",
+    "new_label": "With the Center",
     "new_points": [
       "Prenatal care, a delivery room, and a maternity ward in Assahoun",
       "A pediatric ward for sick children, seen the same day",
       "A lab and a pharmacy under the same roof"
     ],
-    "next": "Scroll to see what your gift builds on that field"
+    "next": "Scroll to See What Your Gift Builds on That Field"
   },
   "flyover": {
-    "title": "How your gift builds the health center",
+    "title": "How Your Gift Builds the Health Center",
     "kicker": "How your gift builds it",
     "impression": "Artist's impression, not yet built",
     "credit": "Based on the plans and 3D perspectives by Komi Joli Tigoe, building technician. Used with his written authorization.",
@@ -99,11 +99,11 @@
         "alt": "Artist's impression: the finished health center from the front, white walls, red roof, columned porch, red cross sign, and a paved forecourt."
       }
     ],
-    "cta": "Lay the foundation",
+    "cta": "Lay the Foundation",
     "cta_note": "Phase 01 is this campaign. Walls, roof, and open doors follow as founding partners join.",
     "static_intro": "The health center, phase by phase, from dig to open doors. Artist's impression, not yet built.",
     "sign": {
-      "label": "Construction site",
+      "label": "Construction Site",
       "name": "Kpotamé Community Health Center, for mothers and children",
       "owner": "APED Association, Togo",
       "plans": "Komi Joli Tigoe, building technician"
@@ -111,27 +111,27 @@
   },
   "holds": {
     "kicker": "What the center holds",
-    "title": "Care close to home, the same day.",
+    "title": "Care Close to Home, the Same Day.",
     "text": "Every room on his plan has a purpose a mother will feel. These are the rooms the foundation carries.",
     "plan": "assets/img/drawings/floor-plan",
     "plan_alt": "Floor plan of the health center: wards along the top, consultation rooms down the left side, a patio in the middle, and the lab and pharmacy on the right.",
-    "sheet_title": "Floor plan",
+    "sheet_title": "Floor Plan",
     "credit_note": "English labels added in place of his French room names; his lines and dimensions unchanged.",
     "items": [
       {
-        "title": "Mothers give birth with skilled hands nearby",
+        "title": "Mothers Give Birth with Skilled Hands Nearby",
         "text": "A delivery room, a midwife's office, and a maternity ward, a short walk away instead of a long road."
       },
       {
-        "title": "Pregnancies are followed, not left to chance",
+        "title": "Pregnancies Are Followed, Not Left to Chance",
         "text": "A prenatal consultation room, with samples taken and analyzed in the center's own lab."
       },
       {
-        "title": "A sick child is seen the day symptoms start",
+        "title": "A Sick Child Is Seen the Day Symptoms Start",
         "text": "A pediatric ward and consultation rooms, so a fever is treated before it becomes an emergency."
       },
       {
-        "title": "Medicine is down the hall",
+        "title": "Medicine Is Down the Hall",
         "text": "A pharmacy and its storeroom in the same building as the care."
       }
     ],
@@ -263,48 +263,48 @@
         "key": false
       }
     ],
-    "link": "See every drawing"
+    "link": "See Every Drawing"
   },
   "proof": {
     "kicker": "Since 1998",
-    "title": "{years} years at work in the Avé Prefecture.",
+    "title": "{years} Years at Work in the Avé Prefecture.",
     "text": "APED is a Togolese nonprofit founded on 18 October 1998 by young people from Avé who refused to stand by. The health center is the next step of work that already reaches children, women, and whole households.",
     "figures_label": "Impact 2023 to 2025",
     "figures": [
       {
         "number": "450+",
-        "label": "Children supported through education",
+        "label": "Children Supported Through Education",
         "note": "256 of them girls"
       },
       {
         "number": "120",
-        "label": "Sanitation facilities built",
+        "label": "Sanitation Facilities Built",
         "note": ""
       },
       {
         "number": "170+",
-        "label": "Women in health and empowerment programs",
+        "label": "Women in Health and Empowerment Programs",
         "note": ""
       },
       {
         "number": "600+",
-        "label": "Households reached through WASH",
+        "label": "Households Reached Through WASH",
         "note": ""
       },
       {
         "number": "74%",
-        "label": "Average program implementation rate",
+        "label": "Average Program Implementation Rate",
         "note": ""
       }
     ],
     "photo": "assets/img/photos/consultation",
     "photo_alt": "A nurse in a white uniform examines a small boy while his mother holds him, in a clinic room.",
     "caption": "A pediatric consultation. Photograph: APED.",
-    "button": "See the impact report"
+    "button": "See the Impact Report"
   },
   "beyond": {
     "kicker": "Beyond the center",
-    "title": "The health center is one part of the work.",
+    "title": "The Health Center Is One Part of the Work.",
     "text": "APED also keeps children in school, builds sanitation for whole households, and trains young women in a trade. These are real apprentices in APED's sewing and hairdressing programs.",
     "photos": [
       {
@@ -331,39 +331,39 @@
     "photo_credit": "Photographs: APED.",
     "programs": [
       {
-        "title": "Education and sponsorship",
+        "title": "Education and Sponsorship",
         "text": "Family sponsorship that keeps children in school: enrolled, staying, finishing."
       },
       {
-        "title": "Maternal and child health",
+        "title": "Maternal and Child Health",
         "text": "Prenatal and postnatal follow-up today, and the Kpotamé Community Health Center tomorrow."
       },
       {
-        "title": "Water, sanitation, and hygiene",
+        "title": "Water, Sanitation, and Hygiene",
         "text": "Sanitation facilities, clean water, and hygiene for households."
       },
       {
-        "title": "Girls' and women's empowerment",
+        "title": "Girls' and Women's Empowerment",
         "text": "Apprenticeships in sewing and hairdressing, so a young woman leaves with a trade she owns."
       }
     ]
   },
   "team": {
     "kicker": "The people behind the work",
-    "title": "Led by people who live in the communities they serve.",
-    "link": "About APED and the team"
+    "title": "Led by People Who Live in the Communities They Serve.",
+    "link": "About APED and the Team"
   },
   "ask": {
     "kicker": "Laying the Foundation",
-    "title": "Become a founding partner.",
+    "title": "Become a Founding Partner.",
     "lead": "The people of Kpotamé gave the land. You lay the first stone of their health center.",
     "amount_line": "lays the foundation. Milestone 1 of the {total} health center.",
-    "cta": "Lay the foundation",
-    "secure": "Secure checkout on Donorbox. You choose the amount and confirm it on the next screen. Gifts to APED are not tax-deductible in the United States at this time.",
+    "cta": "Lay the Foundation",
+    "secure": "Secure checkout on Donorbox. Tap a gift level to start with that amount, and confirm it on the next screen. Gifts to APED are not tax-deductible in the United States at this time.",
     "trust": "At work in the Avé Prefecture since 1998. Quarterly photo and video updates from Kpotamé.",
     "other": "Giving as a company, a foundation, or by wire transfer? Write to [info@apedassociation.org](mailto:info@apedassociation.org).",
     "scene_kicker": "04 Doors open",
-    "scene_title": "Care in Assahoun, not 40 km away.",
+    "scene_title": "Care in Assahoun, Not 40 km Away.",
     "scene_text": "Kpotamé Community Health Center for Women & Children, Assahoun, Commune Avé 1. Doors open with equipment and trained staff.",
     "image": "assets/img/renders/finished-forecourt",
     "image_alt": "3D perspective of the finished health center from the front: white walls, a red tiled roof, a round window in the gable, lit wall lamps, the Centre de Santé sign between two red crosses and a paved forecourt.",

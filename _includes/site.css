@@ -134,8 +134,8 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
 .brand img{width:42px;height:40px}
 .brand b{display:block;font:700 17px/1.1 var(--serif);letter-spacing:.06em}
 .brand small{display:block;font:600 11px/1.3 var(--sans);letter-spacing:.04em;opacity:.72;margin-top:3px}
-.links{margin-left:clamp(32px,6vw,120px)}
-.links ul{display:flex;gap:30px}
+.links{margin-left:clamp(28px,3.4vw,120px)}
+.links ul{display:flex;gap:clamp(16px,1.3vw,30px)}
 .links a{font:600 14.5px/1 var(--sans);text-decoration:none;color:var(--ink);padding:10px 0;border-bottom:1.5px solid transparent;white-space:nowrap}
 .links a:hover,.links a[aria-current]{border-color:var(--lat)}
 .top__end{margin-left:auto;display:flex;align-items:center;gap:14px}
@@ -146,7 +146,6 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
 .drawer a{display:block;padding:14px 0;font:600 18px/1.2 var(--sans);text-decoration:none;border-bottom:1px solid var(--hair)}
 /* home: links stay on the ground, clear of the photo panel */
 /* over a split page head the links stay on the ground, clear of the photo panel */
-.top:not(.is-solid) .links li.opt{display:none}
 .banner{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:10px 20px}
 .banner a{color:var(--lat-soft);font-weight:700}
 
@@ -361,7 +360,11 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
 .ask__amt{margin-top:28px;color:var(--lat);font-size:clamp(48px,4.45vw,64px)}
 .ask__line{font-weight:700;font-size:16px;margin-top:12px}
 .tiers{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;margin-top:32px;max-width:560px;border-bottom:1px solid var(--hair)}
-.tiers li{display:flex;gap:14px;align-items:baseline;border-top:1px solid var(--hair);padding:16px 0;min-height:70px}
+.tiers li{border-top:1px solid var(--hair)}
+.tiers .tier{display:flex;gap:14px;align-items:baseline;padding:16px 0;min-height:70px;text-decoration:none;color:inherit}
+.tiers .tier .arrow{margin-left:auto;flex:none;width:14px;height:14px;color:var(--lat);align-self:center;transition:transform .2s}
+.tiers .tier:hover b,.tiers .tier:focus-visible b{color:var(--lat)}
+.tiers .tier:hover .arrow{transform:translateX(3px)}
 .tiers b{font:700 20px/1 var(--serif);min-width:56px;flex:none}
 .tiers span{font-size:13.5px;line-height:1.4;color:var(--muted)}
 .ask__copy .btn{margin-top:32px;max-width:560px}
@@ -577,13 +580,14 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
   .change__next{margin-top:44px}
   .fly__track{height:400vh}
   .fly__stage{background:var(--ink)}
-  .fly__stage{--vb:max(92vw,calc(100svh - 64px - 330px))}
+  .fly__stage{--vb:max(92vw,calc(100svh - 64px - 220px))}
   .fly__poster,.fly__video{inset:64px 0 auto 0;height:var(--vb);object-position:50% 50%}
   .fly__scrim{background:linear-gradient(180deg,rgba(31,43,58,0) 0,rgba(31,43,58,0) calc(64px + var(--vb) - 110px),var(--ink) calc(64px + var(--vb)))}
   .fly__tag{display:none}
   .fly__low{left:20px;right:20px;bottom:18px}
   .fly__phases{height:252px}
   .fly__ph{bottom:auto;top:0}
+  .fly__ph:not([data-phase="3"]){top:auto;bottom:0}
   .fly__ph h3{font-size:24px}
   .fly__ph .sign__line{font-size:14.5px}
   .sign__rows,.sign__foot{display:none}
@@ -624,7 +628,7 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
   .ask__credit{left:20px;right:20px;bottom:14px;font-size:11px}
   .ask__copy{padding:56px 20px 72px}
   .tiers{grid-template-columns:1fr}
-  .tiers li{min-height:0;padding:14px 0}
+  .tiers .tier{min-height:0;padding:14px 0}
   .ph{padding-top:64px}
   .ph__media{order:-1;height:300px}
   .ph--sky .ph__media img{padding:24px 12px}
@@ -685,19 +689,19 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
 /* 2. the field's dusk rolls on into the paper of "the same road, two endings" */
 /* it passes through the same dust (#EDDCCF) that sits above the field, so the photograph is held between two hazes */
 .story__head{background:linear-gradient(180deg,rgba(237,239,234,0) 0,#F2ECE4 52%,#EDDCCF 100%)}
-.story__field::after{background:linear-gradient(rgba(31,43,58,0),rgba(31,43,58,.9) 92%,#303A48 100%)}
-.story + .sec--paper{padding-top:200px;
-  background:linear-gradient(180deg,#303A48 0,#4A4B55 12%,#746A6B 27%,#A6958D 44%,#D3C1B5 62%,#EDDCCF 78%,#F5EEE8 89%,rgba(250,250,247,0) 100%) top/100% 184px no-repeat,var(--paper)}
+.story__field::after{background:linear-gradient(rgba(52,36,28,0),rgba(52,36,28,.86) 90%,#3A2A21 100%)}
+.story + .sec--paper{padding-top:136px;
+  background:linear-gradient(180deg,#3A2A21 0,#7A5C4B 22%,#BFA392 48%,#E6D5C8 72%,#F5EEE8 88%,rgba(250,250,247,0) 100%) top/100% 104px no-repeat,var(--paper)}
 /* 3. the film lets go into the drawing table: the last frame of the 3D impression melts down into the floor plan.
    The stage also dissolves into the ground at its foot. Without the film (no script, reduced motion) it opens from the ground. */
-.is-home .fly + .sec--stage{padding-top:176px;
-  background:linear-gradient(180deg,rgba(220,229,223,0) 0,var(--stage) 150px,var(--stage) calc(100% - 170px),rgba(220,229,223,0) 100%)}
+.is-home .fly + .sec--stage{padding-top:128px;
+  background:linear-gradient(180deg,rgba(220,229,223,0) 0,var(--stage) 72px,var(--stage) calc(100% - 170px),rgba(220,229,223,0) 100%)}
 .is-home .fly + .sec--stage::before{
   -webkit-mask-image:radial-gradient(ellipse 70% 75% at 32% 50%,#000 20%,transparent 80%),linear-gradient(180deg,transparent 0,#000 260px);-webkit-mask-composite:source-in;
   mask-image:radial-gradient(ellipse 70% 75% at 32% 50%,#000 20%,transparent 80%),linear-gradient(180deg,transparent 0,#000 260px);mask-composite:intersect}
 @media (prefers-reduced-motion:no-preference){
-  .js .is-home .fly + .sec--stage{padding-top:240px;
-    background:linear-gradient(180deg,rgba(31,43,58,var(--fly-end,.9)) 0,rgba(31,43,58,.74) 12%,rgba(31,43,58,.52) 26%,rgba(31,43,58,.3) 44%,rgba(31,43,58,.13) 64%,rgba(31,43,58,.03) 84%,rgba(31,43,58,0) 100%) top/100% 216px no-repeat,
+  .js .is-home .fly + .sec--stage{padding-top:156px;
+    background:linear-gradient(180deg,rgba(31,43,58,var(--fly-end,.9)) 0,rgba(31,43,58,.74) 12%,rgba(31,43,58,.52) 26%,rgba(31,43,58,.3) 44%,rgba(31,43,58,.13) 64%,rgba(31,43,58,.03) 84%,rgba(31,43,58,0) 100%) top/100% 112px no-repeat,
                linear-gradient(180deg,var(--stage) calc(100% - 170px),rgba(220,229,223,0) 100%)}
 }
 /* 4. the ask, dialed down: the sky behind the finished building rises out of the ground instead of starting on a line,
@@ -714,12 +718,12 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
     -webkit-mask-image:linear-gradient(180deg,#000 58%,rgba(0,0,0,.62) 72%,rgba(0,0,0,.22) 84%,transparent 92%);
     mask-image:linear-gradient(180deg,#000 58%,rgba(0,0,0,.62) 72%,rgba(0,0,0,.22) 84%,transparent 92%)}
   .hero .cap{left:20px;right:20px;bottom:2px;text-align:left;max-width:none;font-size:12px}
-  .story + .sec--paper{padding-top:136px;background-size:100% 120px,auto}
+  .story + .sec--paper{padding-top:112px;background-size:100% 96px,auto}
   .is-home .fly + .sec--stage{padding-top:120px}
   .is-home .fly + .sec--stage::before{
     -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 40%,#000 20%,transparent 85%),linear-gradient(180deg,transparent 0,#000 180px);
     mask-image:radial-gradient(ellipse 90% 60% at 50% 40%,#000 20%,transparent 85%),linear-gradient(180deg,transparent 0,#000 180px)}
-  .js .is-home .fly + .sec--stage{--fly-end:1;padding-top:176px;background-size:100% 150px,auto}
+  .js .is-home .fly + .sec--stage{--fly-end:1;padding-top:120px;background-size:100% 88px,auto}
   .ask__scene::before{-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.5) 48px,#000 140px);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.5) 48px,#000 140px)}
 }
 /* laterite on the sky panel was 3.5:1 (now 3.9:1 where the sky rises from the ground); the darker laterite keeps the kicker above 4.5:1 */
@@ -764,3 +768,8 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
   [data-reveal].story__video{--rv-x:24px;--rv-d:0s}
   .is-pre[data-reveal=rise]{--rv-y:28px}
 }
+/* one grade (audit 12/3): renders and film frames ran cool and glossy next to the field photographs (photos R-B about +20 to +37, renders about 0, the front render -11).
+   A light warm pass brings them into the same light; measured target, not taste. The roof view is already warm and keeps its own color. */
+img[src*="/renders/"]:not([src*="render-roof"]),.fly__poster,.fly__video{filter:sepia(.2) saturate(.82) contrast(.97)}
+/* the donate render's polished forecourt read as a product reflection: let it go into the ground instead */
+.ph--sky .ph__media img,.ask__bld img{-webkit-mask-image:linear-gradient(180deg,#000 64%,rgba(0,0,0,.55) 78%,transparent 94%);mask-image:linear-gradient(180deg,#000 64%,rgba(0,0,0,.55) 78%,transparent 94%)}

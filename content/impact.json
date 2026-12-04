@@ -2,8 +2,8 @@
   "seo_title": "Impact 2023 to 2025",
   "seo_description": "Between 2023 and 2025 APED supported 450+ children through education, built 120 sanitation facilities, and reached 600+ households, with a 74% average implementation rate.",
   "hero": {
-    "label": "Impact report 2023 to 2025",
-    "title": "Three years of measurable change in rural Togo.",
+    "label": "Impact Report 2023 to 2025",
+    "title": "Three Years of Measurable Change in Rural Togo.",
     "text": "Between 2023 and 2025, APED ran integrated community programs across education, maternal health, WASH, vocational training, and women's economic empowerment, reaching a 74% overall implementation rate despite financial and logistical constraints.",
     "photo": "assets/img/photos/sewing-workshop",
     "photo_alt": "A young woman sews at a machine in a workshop, with fabric piled around her.",
@@ -12,28 +12,28 @@
   "figures": [
     {
       "number": "450+",
-      "label": "Vulnerable children supported through education, 256 of them girls"
+      "label": "Vulnerable Children Supported Through Education, 256 of Them Girls"
     },
     {
       "number": "120",
-      "label": "Sanitation facilities built"
+      "label": "Sanitation Facilities Built"
     },
     {
       "number": "170+",
-      "label": "Women in health and economic empowerment programs"
+      "label": "Women in Health and Economic Empowerment Programs"
     },
     {
       "number": "600+",
-      "label": "Households reached through WASH"
+      "label": "Households Reached Through WASH"
     },
     {
       "number": "74%",
-      "label": "Average program implementation rate"
+      "label": "Average Program Implementation Rate"
     }
   ],
   "performance": {
-    "label": "Program performance",
-    "title": "Planned against achieved, 2023 to 2025.",
+    "label": "Program Performance",
+    "title": "Planned Against Achieved, 2023 to 2025.",
     "text": "Six program areas. Strong field delivery in maternal health and WASH infrastructure; the gaps in vocational training and hygiene kits show where more funding goes furthest.",
     "sectors": [
       {
@@ -76,17 +76,17 @@
   },
   "insights": [
     {
-      "title": "Where APED is exceptional",
+      "title": "Where APED Is Exceptional",
       "text": "Maternal Health (100%) and WASH Infrastructure (100%) show strong field execution. Women's Economic Empowerment (92%) shows high community engagement. These are areas where funding turns directly into outcomes."
     },
     {
-      "title": "Where targeted funding goes furthest",
+      "title": "Where Targeted Funding Goes Furthest",
       "text": "Vocational Training (61%) and Hygiene Kits Distribution (70%) fell short mainly for lack of resources. Each has a clear cost per person to scale: more funding removes the bottleneck rather than testing a new idea."
     }
   ],
   "community": {
-    "label": "Community impact",
-    "title": "What changed in daily life.",
+    "label": "Community Impact",
+    "title": "What Changed in Daily Life.",
     "photo": "assets/img/photos/hair-salon",
     "photo_alt": "A busy hair salon: women and apprentices at work in front of a long mirror.",
     "caption": "A salon at work. Photograph: APED.",
@@ -126,8 +126,8 @@
     ]
   },
   "testimony": {
-    "label": "In her words",
-    "title": "Why the health center comes next.",
+    "label": "In Her Words",
+    "title": "Why the Health Center Comes Next.",
     "text": "Maternal health programs reached every target. What they cannot do is shorten the road. Mawunyo explains what the distance means for mothers like her: the hard journey of a pregnant woman to the nearest health center, and the emergency transfer to a hospital when more specialized care is needed.",
     "video": "assets/video/testimony-mawunyo-en.mp4",
     "poster": "assets/img/photos/testimony-poster-360.webp",
@@ -135,8 +135,8 @@
     "video_alt": "Mawunyo, holding her baby, speaks to the camera in a garden, with English subtitles."
   },
   "challenges": {
-    "label": "Key challenges",
-    "title": "What stands between APED and more impact.",
+    "label": "Key Challenges",
+    "title": "What Stands Between APED and More Impact.",
     "items": [
       "Limited funding to scale child health and vaccination programs",
       "Not enough resources to expand vocational training",
@@ -145,8 +145,8 @@
     ]
   },
   "outlook": {
-    "label": "Strategic outlook 2026 to 2028",
-    "title": "How APED grows next.",
+    "label": "Strategic Outlook 2026 to 2028",
+    "title": "How APED Grows Next.",
     "items": [
       "Build and open the Kpotamé Community Health Center",
       "Expand WASH programs to more rural villages",
@@ -156,8 +156,8 @@
     ]
   },
   "why": {
-    "label": "Why support APED",
-    "title": "A grounded investment in rural Togo.",
+    "label": "Why Support APED",
+    "title": "A Grounded Investment in Rural Togo.",
     "reasons": [
       "Measurable delivery across education, health, WASH, and economic empowerment",
       "Deep community presence and trust at the grassroots",
@@ -166,7 +166,7 @@
       "A clear priority: the Kpotamé Community Health Center",
       "Open to development agencies, foundations, and impact investors committed to rural Togo"
     ],
-    "primary_button": "Lay the foundation",
-    "secondary_button": "Discuss a partnership"
+    "primary_button": "Lay the Foundation",
+    "secondary_button": "Discuss a Partnership"
   }
 }

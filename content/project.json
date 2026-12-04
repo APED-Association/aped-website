@@ -2,10 +2,10 @@
   "seo_title": "Our Project: Kpotamé Community Health Center",
   "seo_description": "The Kpotamé Community Health Center for Women & Children in Assahoun, Togo: the plans, the cleared field, the four phases, and how to become a founding partner.",
   "hero": {
-    "label": "The health center",
+    "label": "The Health Center",
     "title": "Kpotamé Community Health Center for Women & Children",
     "text": "Assahoun, Commune Avé 1. A health center for 18,000+ people in 17 villages who travel up to 40 kilometers (about 25 miles) for basic care today. A community that is not waiting: they gave the land, and they are building it with you.",
-    "cta": "Lay the foundation",
+    "cta": "Lay the Foundation",
     "image": "assets/img/renders/photo-corner",
     "image_alt": "Artist's impression of the planned health center from the front corner, as a photograph: the columned entrance porch, white walls, a red tiled roof, and the sign Centre de Santé between two red crosses.",
     "caption": "Artist's impression, made from the 3D perspective by Komi Joli Tigoe, building technician. Used with his written authorization. Not yet built."
@@ -13,7 +13,7 @@
   "facts": [
     {
       "number": "18,000+",
-      "label": "People it will serve"
+      "label": "People It Will Serve"
     },
     {
       "number": "17",
@@ -21,16 +21,16 @@
     },
     {
       "number": "$41,522",
-      "label": "Milestone one: the foundation"
+      "label": "Milestone One: The Foundation"
     },
     {
       "number": "$450K",
-      "label": "Health center goal"
+      "label": "Health Center Goal"
     }
   ],
   "field": {
-    "label": "The field today",
-    "title": "Given by the community. Cleared and ready.",
+    "label": "The Field Today",
+    "title": "Given by the Community. Cleared and Ready.",
     "paragraphs": [
       "The people of Kpotamé contributed the land for their health center. A signed certificate of donation gives the land to APED. The site has been cleared. What it needs now is its foundation.",
       "This is the starting point of every story we will send you as a founding partner: quarterly photo and video updates from this field, until the doors open."
@@ -40,10 +40,10 @@
     "caption": "A cleared field of red earth. Photograph: APED."
   },
   "drawings": {
-    "label": "The plans",
-    "title": "Every room, drawn before it is built.",
+    "label": "The Plans",
+    "title": "Every Room, Drawn Before It Is Built.",
     "text": "These are the technician's working drawings for the center. His sheets are labeled in French; here the titles and room names are in English, added by us. His lines and dimensions are unchanged.",
-    "room_key_title": "Floor plan key",
+    "room_key_title": "Floor Plan Key",
     "room_key": [
       {
         "en": "Maternity ward"
@@ -100,7 +100,7 @@
         "en": "Veranda"
       }
     ],
-    "renders_title": "3D perspectives",
+    "renders_title": "3D Perspectives",
     "renders": [
       {
         "image": "assets/img/renders/photo-front",
@@ -109,12 +109,12 @@
       },
       {
         "image": "assets/img/renders/render-side",
-        "title": "Long side",
+        "title": "Long Side",
         "alt": "3D perspective of the long side of the center: a row of wood-framed windows under a red tiled roof, with palms."
       },
       {
         "image": "assets/img/renders/render-roof",
-        "title": "Roof, from above",
+        "title": "Roof, from Above",
         "alt": "3D top-down view of the center's red tiled roof with palms around it."
       }
     ],
@@ -127,7 +127,7 @@
         ],
         "w": 1200,
         "h": 1351,
-        "title": "Foundation plan",
+        "title": "Foundation Plan",
         "text": "The footings and foundation walls: phase 01, the gift this campaign raises.",
         "alt": "Foundation plan: a grid of footings, marked in red, joined by foundation walls, with grid lines A to Z and 1 to 27.",
         "ink": false,
@@ -135,7 +135,7 @@
       },
       {
         "floorplan": true,
-        "title": "Floor plan",
+        "title": "Floor Plan",
         "text": "Every ward and room. The English labels sit where his French room names were."
       },
       {
@@ -161,7 +161,7 @@
         ],
         "w": 1400,
         "h": 318,
-        "title": "Right elevation",
+        "title": "Right Elevation",
         "text": "The long side of the center, as he drew it.",
         "alt": "Right side elevation of the building: a long white wall with windows under a red roof.",
         "ink": true,
@@ -175,7 +175,7 @@
         ],
         "w": 1025,
         "h": 289,
-        "title": "Front elevation",
+        "title": "Front Elevation",
         "text": "The entrance front, with the round window in the gable.",
         "alt": "Front elevation drawing: the central gable with a round window over the entrance.",
         "ink": true
@@ -188,7 +188,7 @@
         ],
         "w": 1400,
         "h": 255,
-        "title": "Rear elevation",
+        "title": "Rear Elevation",
         "text": "The back of the building.",
         "alt": "Rear elevation drawing of the building with its gable.",
         "ink": true
@@ -211,8 +211,8 @@
     "renders_note": "3D perspectives by Komi Joli Tigoe, building technician. Used with his written authorization. Not yet built."
   },
   "roadmap": {
-    "label": "Project roadmap",
-    "title": "From cleared ground to open doors.",
+    "label": "Project Roadmap",
+    "title": "From Cleared Ground to Open Doors.",
     "text": "Four phases, built in the open. Each quarter, founding partners receive photo and video updates: real progress and real stories.",
     "phases": [
       {
@@ -238,7 +238,7 @@
       },
       {
         "number": "04",
-        "title": "Doors open",
+        "title": "Doors Open",
         "text": "Medical equipment and trained staff, so the center serves the community for generations.",
         "status": "Upcoming",
         "active": false
@@ -246,9 +246,9 @@
     ]
   },
   "partners": {
-    "label": "Founding partners",
-    "title": "Become a founding partner.",
+    "label": "Founding Partners",
+    "title": "Become a Founding Partner.",
     "text": "Your gift makes you part of the founding story of this community's health center. Every partner receives quarterly photo and video updates from the field.",
-    "cta": "Lay the foundation"
+    "cta": "Lay the Foundation"
   }
 }

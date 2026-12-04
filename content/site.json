@@ -8,18 +8,18 @@
   "founded": "1998-10-18",
   "location": "Assahoun, Avé Prefecture, Maritime Region, Togo",
   "linkedin_label": "Association APED on LinkedIn",
- "linkedin_url": "https://www.linkedin.com/company/aped-association/",
+  "linkedin_url": "https://www.linkedin.com/company/aped-association/",
   "logo": "assets/img/brand/logo-mark-96.webp",
   "logo_alt": "APED Association logo",
   "donate_url": "https://donorbox.org/rural-health-center-for-women-and-children-kpotame-assahoun-togo-943932",
   "give_label": "Give",
   "menu": [
     {
-      "label": "The health center",
+      "label": "The Health Center",
       "url": "our-project/"
     },
     {
-      "label": "Our story",
+      "label": "Our Story",
       "url": "about/"
     },
     {
@@ -27,7 +27,7 @@
       "url": "impact/"
     },
     {
-      "label": "Get involved",
+      "label": "Get Involved",
       "url": "get-involved/"
     },
     {
@@ -41,9 +41,9 @@
   ],
   "campaign": {
     "name": "Laying the Foundation",
-    "milestone_label": "Milestone one: the foundation",
+    "milestone_label": "Milestone One: The Foundation",
     "milestone_amount": "$41,522",
-    "total_label": "Health center goal",
+    "total_label": "Health Center Goal",
     "total_amount": "$450K"
   },
   "credit": "Plans and 3D perspectives by Komi Joli Tigoe, building technician. Used with his written authorization.",
@@ -54,10 +54,10 @@
     "og_alt": "APED Association: the nearest care is up to 40 km down this road. Lay the foundation of the Kpotamé Community Health Center."
   },
   "newsletter": {
-    "title": "Stay close to the work",
+    "title": "Stay Close to the Work",
     "text": "Field updates, milestones, and stories from the Avé Prefecture. A few times a year, never more.",
     "placeholder": "your@email.com",
-    "button": "Keep me posted"
+    "button": "Keep Me Posted"
   },
   "footer_line": "At work in the Avé Prefecture since 1998.",
   "footer_text": "APED Association. All rights reserved.",

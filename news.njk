@@ -15,7 +15,7 @@ eleventyComputed:
     <ul class="posts" data-reveal="steps">
       {% for a in collections.articles %}
       <li><time datetime="{{ a.date | isoDate }}">{{ a.date | longDate }}</time>
-        <div><h2><a href="{{ a.url | url }}">{{ a.data.title }}</a></h2><p>{{ a.data.summary }}</p><a class="tlink" href="{{ a.url | url }}" aria-label="Read the article: {{ a.data.title }}">Read the article {{ arrow() }}</a></div>
+        <div><h2><a href="{{ a.url | url }}">{{ a.data.title }}</a></h2><p>{{ a.data.summary }}</p><a class="tlink" href="{{ a.url | url }}" aria-label="Read the Article: {{ a.data.title }}">Read the Article {{ arrow() }}</a></div>
         {% if a.data.thumbnail %}<img src="{{ a.data.thumbnail | u }}" width="700" height="307" alt="{{ a.data.thumbnail_alt }}" loading="lazy" decoding="async">{% else %}<span></span>{% endif %}</li>
       {% endfor %}
       {% for p in news.posts %}

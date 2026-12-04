@@ -246,7 +246,7 @@ preload:
     <p class="lead">{{ a.lead }}</p>
     <p class="money ask__amt">{{ site.campaign.milestone_amount }}</p>
     <p class="ask__line">{{ a.amount_line | tokens }}</p>
-    <ul class="tiers" data-reveal="steps">{% for t in donate.tiers %}<li><b>{{ t.amount }}</b><span>{{ t.text }}</span></li>{% endfor %}</ul>
+    <ul class="tiers" data-reveal="steps">{% for t in donate.tiers %}<li><a class="tier" href="{{ site.donate_url }}?amount={{ t.amount | replace('$','') | replace(',','') }}" target="_blank" rel="noopener" aria-label="Give {{ t.amount }} on Donorbox: {{ t.text }}"><b>{{ t.amount }}</b><span>{{ t.text }}</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>{% endfor %}</ul>
     <a class="btn btn--wide" href="{{ site.donate_url }}" target="_blank" rel="noopener">{{ a.cta }} {{ arrow() }}</a>
     <div class="ask__fine">
       <p>{{ a.secure }}</p>

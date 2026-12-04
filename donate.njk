@@ -22,7 +22,7 @@ eleventyComputed:
     </div>
     <div class="split__b">
       <h2 class="kicker" id="tiers-title">{{ d.tiers_label }}</h2>
-      <ul class="tiers" style="max-width:none" data-reveal="steps">{% for t in d.tiers %}<li><b>{{ t.amount }}</b><span>{{ t.text }}</span></li>{% endfor %}</ul>
+      <ul class="tiers" style="max-width:none" data-reveal="steps">{% for t in d.tiers %}<li><a class="tier" href="{{ site.donate_url }}?amount={{ t.amount | replace('$','') | replace(',','') }}" target="_blank" rel="noopener" aria-label="Give {{ t.amount }} on Donorbox: {{ t.text }}"><b>{{ t.amount }}</b><span>{{ t.text }}</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>{% endfor %}</ul>
       <a class="btn btn--wide" style="margin-top:28px" href="{{ site.donate_url }}" target="_blank" rel="noopener">{{ d.cta }} {{ arrow() }}</a>
     </div>
   </div>
